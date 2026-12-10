@@ -1,0 +1,134 @@
+@prefix dcmi: <https://hiltonroscoe.com/ns/gufo/dcmi#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#foundational-abox> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/dcmi#> , <http://purl.org/nemo/gufo#> ;
+    dc:title "gUFO-DCMI Metadata Terms spine examples"@en ;
+    rdfs:comment """
+        Publication, vocabulary, the four namespaces, and the works section 1 and
+        section 9 cite. The publication is a normative publication and not a W3C
+        Recommendation. Citation bookkeeping stays in ontology/references.ttl.
+    """@en .
+
+dcmi:DcmiMetadataTerms2020 a markup:NormativePublication ,
+        [ owl:complementOf markup:Recommendation ] ;
+    rdfs:label "DCMI Metadata Terms"@en ;
+    skos:definition "The DCMI recommendation, issued 2020-01-20, that states the metadata terms, the fifteen elements, and the type vocabulary."@en ;
+    markup:defines dcmi:DublinCoreTerms ;
+    dc:identifier "http://dublincore.org/specifications/dublin-core/dcmi-terms/2020-01-20/" ;
+    dc:date "2020-01-20" ;
+    cov:clauseNumber "main-content" .
+
+dcmi:DublinCoreTerms a dcmi:MetadataVocabulary ;
+    rdfs:label "DCMI metadata terms"@en ;
+    skos:definition "The vocabulary this recommendation defines, including the four namespaces."@en ;
+    dcmi:hasNamespace dcmi:ns_elements11 , dcmi:ns_terms , dcmi:ns_dcmitype , dcmi:ns_dcam ;
+    cov:clauseNumber "section-1" .
+
+dcmi:hasNamespace a owl:ObjectProperty ;
+    rdfs:label "has namespace"@en ;
+    skos:definition "Relates the vocabulary to one of the four namespaces section 1 enumerates."@en ;
+    rdfs:domain dcmi:MetadataVocabulary ;
+    rdfs:range dcmi:TermNamespace ;
+    cov:clauseNumber "section-1" .
+
+dcmi:ns_elements11 a dcmi:TermNamespace ;
+    rdfs:label "elements 1.1 namespace"@en ;
+    skos:definition "The namespace created for the fifteen-element set."@en ;
+    dcmi:termUri "http://purl.org/dc/elements/1.1/" ;
+    cov:clauseNumber "section-1" .
+
+dcmi:ns_terms a dcmi:TermNamespace ;
+    rdfs:label "terms namespace"@en ;
+    skos:definition "The namespace of the terms coined beyond the original fifteen elements, including the mirrored elements."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/" ;
+    cov:clauseNumber "section-1" .
+
+dcmi:ns_dcmitype a dcmi:TermNamespace ;
+    rdfs:label "type namespace"@en ;
+    skos:definition "The namespace of the DCMI type vocabulary."@en ;
+    dcmi:termUri "http://purl.org/dc/dcmitype/" ;
+    cov:clauseNumber "section-1" .
+
+dcmi:ns_dcam a dcmi:TermNamespace ;
+    rdfs:label "vocabulary-description namespace"@en ;
+    skos:definition "The namespace of the terms used to describe DCMI terms."@en ;
+    dcmi:termUri "http://purl.org/dc/dcam/" ;
+    cov:clauseNumber "section-1" .
+
+dcmi:iso15836-1 a markup:ReferencedPublication ;
+    rdfs:label "ISO 15836-1:2017"@en ;
+    skos:definition "The ISO edition of the core element set that section 1 cites. This ontology does not import it."@en ;
+    dc:identifier "https://www.iso.org/standard/71339.html" ;
+    cov:clauseNumber "section-references" .
+
+dcmi:iso15836-2 a markup:ReferencedPublication ;
+    rdfs:label "ISO 15836-2:2019"@en ;
+    skos:definition "The ISO edition of the further DCMI terms that section 1 cites. This ontology does not import it."@en ;
+    dc:identifier "https://www.iso.org/standard/71341.html" ;
+    cov:clauseNumber "section-references" .
+
+dcmi:namespacePolicy a markup:ReferencedPublication ;
+    rdfs:label "DCMI Namespace Policy"@en ;
+    skos:definition "The namespace policy section 1 cites for the four DCMI namespaces."@en ;
+    dc:identifier "http://dublincore.org/specifications/dublin-core/dcmi-namespace/" ;
+    cov:clauseNumber "section-references" .
+
+dcmi:bib-accrual-method a markup:ReferencedPublication ;
+    rdfs:label "Collection Description Accrual Method Vocabulary"@en ;
+    skos:definition "A work the recommendation's bibliography names. No ontology of this work is imported."@en ;
+    dc:identifier "https://dublincore.org/groups/collections/accrual-method/" ;
+    cov:clauseNumber "section-9" .
+
+dcmi:bib-accrual-policy a markup:ReferencedPublication ;
+    rdfs:label "Collection Description Accrual Policy Vocabulary"@en ;
+    skos:definition "A work the recommendation's bibliography names. No ontology of this work is imported."@en ;
+    dc:identifier "https://dublincore.org/groups/collections/accrual-policy/" ;
+    cov:clauseNumber "section-9" .
+
+dcmi:bib-frequency a markup:ReferencedPublication ;
+    rdfs:label "Collection Description Frequency Vocabulary"@en ;
+    skos:definition "A work the recommendation's bibliography names. No ontology of this work is imported."@en ;
+    dc:identifier "https://dublincore.org/groups/collections/frequency/" ;
+    cov:clauseNumber "section-9" .
+
+dcmi:bib-type-vocabulary a markup:ReferencedPublication ;
+    rdfs:label "DCMI Type Vocabulary"@en ;
+    skos:definition "A work the recommendation's bibliography names. No ontology of this work is imported."@en ;
+    dc:identifier "https://dublincore.org/documents/dcmi-type-vocabulary/" ;
+    cov:clauseNumber "section-9" .
+
+dcmi:bib-edtf a markup:ReferencedPublication ;
+    rdfs:label "Extended Date/Time Format Specification"@en ;
+    skos:definition "A work the recommendation's bibliography names. No ontology of this work is imported."@en ;
+    dc:identifier "http://www.loc.gov/standards/datetime/" ;
+    cov:clauseNumber "section-9" .
+
+dcmi:bib-iso8601 a markup:ReferencedPublication ;
+    rdfs:label "ISO 8601 date and time format"@en ;
+    skos:definition "A work the recommendation's bibliography names. No ontology of this work is imported."@en ;
+    dc:identifier "https://www.iso.org/iso-8601-date-and-time-format.html" ;
+    cov:clauseNumber "section-9" .
+
+dcmi:bib-mime a markup:ReferencedPublication ;
+    rdfs:label "IANA media types"@en ;
+    skos:definition "A work the recommendation's bibliography names. No ontology of this work is imported."@en ;
+    dc:identifier "https://www.iana.org/assignments/media-types/media-types.xhtml" ;
+    cov:clauseNumber "section-9" .
+
+dcmi:bib-tgn a markup:ReferencedPublication ;
+    rdfs:label "Getty Thesaurus of Geographic Names"@en ;
+    skos:definition "A work the recommendation's bibliography names. No ontology of this work is imported."@en ;
+    dc:identifier "https://www.getty.edu/research/tools/vocabulary/tgn/index.html" ;
+    cov:clauseNumber "section-9" .
+
+dcmi:bib-w3cdtf a markup:ReferencedPublication ;
+    rdfs:label "W3C note on date and time formats"@en ;
+    skos:definition "A work the recommendation's bibliography names. No ontology of this work is imported."@en ;
+    dc:identifier "https://www.w3.org/TR/NOTE-datetime" ;
+    cov:clauseNumber "section-9" .

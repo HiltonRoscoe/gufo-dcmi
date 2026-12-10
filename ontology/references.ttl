@@ -1,0 +1,53 @@
+@prefix dcmi: <https://hiltonroscoe.com/ns/gufo/dcmi#> .
+@prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+# Citation record. Not imported by the spine, and not loaded by the reasoner.
+# T2 rows name both edition strings. T5 imports of the URI ontology and the
+# language-tag grammar stay on the spine and are not repeated here.
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#references> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/dcmi#> , <https://hiltonroscoe.com/ns/gufo/citation#> ;
+    dc:title "gUFO-DCMI Metadata Terms citation record"@en ;
+    rdfs:comment "Bookkeeping for cited editions. A reasoned module does not import this ontology."@en .
+
+dcmi:rfc4646-record a markup:ReferencedPublication ;
+    rdfs:label "RFC 4646"@en ;
+    cit:citedEdition "RFC 4646" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/bcp47#grammar> .
+
+dcmi:rfc3066-record a markup:ReferencedPublication ;
+    rdfs:label "RFC 3066"@en ;
+    cit:citedEdition "RFC 3066" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/bcp47#grammar> .
+
+dcmi:rfc1766-record a markup:ReferencedPublication ;
+    rdfs:label "RFC 1766"@en ;
+    cit:citedEdition "RFC 1766" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/bcp47#grammar> .
+
+<https://hiltonroscoe.com/ns/gufo/bcp47#grammar> cit:modeledEdition "RFC 5646, September 2009" .
+
+dcmi:historical-terms a markup:ReferencedPublication ;
+    rdfs:label "DCMI Metadata Terms"@en ;
+    skos:definition "The historical dublincore.org documents path for DCMI Metadata Terms. The modeled edition is the 2020-01-20 recommendation in this ontology."@en ;
+    dc:identifier "http://dublincore.org/documents/dcmi-terms/" .
+
+dcmi:dces-1-1 a markup:ReferencedPublication ;
+    rdfs:label "Dublin Core Metadata Element Set, Version 1.1"@en ;
+    skos:definition "The separate element-set document. The fifteen elements are stated in section 3 of the 2020-01-20 recommendation and encoded here."@en ;
+    dc:identifier "http://dublincore.org/documents/dces/" .
+
+dcmi:type-vocabulary-2010 a markup:ReferencedPublication ;
+    rdfs:label "DCMI Type Vocabulary"@en ;
+    skos:definition "The type vocabulary dated 2010-10-11. Section 7 of the 2020-01-20 recommendation states the types encoded here."@en ;
+    dc:identifier "http://dublincore.org/documents/2010/10/11/dcmi-type-vocabulary" .
+
+dcmi:abstract-model-2007 a markup:ReferencedPublication ;
+    rdfs:label "DCMI Abstract Model"@en ;
+    skos:definition "The abstract model of 2007-06-04 cited from the memberOf term."@en ;
+    dc:identifier "https://www.dublincore.org/specifications/dublin-core/abstract-model/2007-06-04/" .

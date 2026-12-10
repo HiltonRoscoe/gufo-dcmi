@@ -1,0 +1,1099 @@
+@prefix dcmi: <https://hiltonroscoe.com/ns/gufo/dcmi#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#terms> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/dcmi#> ;
+    dc:title "gUFO-DCMI Metadata Terms"@en ;
+    rdfs:comment """
+        One individual for each term in sections 2 through 8 of the 2020-01-20
+        recommendation. Property, class, syntax-encoding-scheme, and
+        vocabulary-encoding-scheme terms are disjoint. The fifteen element
+        properties are disjoint from the literal-ranged properties.
+        dcmi:date narrows the element date and is literal-ranged.
+        dcmi:elements11-date is the element date and is not literal-ranged.
+        Those two are not the same term. dcmi:URI names uri:URI as its value
+        class. dcmi:RFC5646 names bcp47:LanguageTag as its value class.
+        dcmi:RFC4646, dcmi:RFC3066, and dcmi:RFC1766 do not.
+    """@en .
+
+dcmi:abstract a dcmi:PropertyTerm ;
+    rdfs:label "Abstract"@en ;
+    skos:definition "DCMI property published under the label Abstract. It is a narrower property than Description (elements namespace) and Description (terms namespace)."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/abstract" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "abstract" ;
+    dcmi:narrowsProperty dcmi:elements11-description ;
+    dcmi:narrowsProperty dcmi:description .
+
+dcmi:accessRights a dcmi:PropertyTerm ;
+    rdfs:label "Access Rights"@en ;
+    skos:definition "DCMI property published under the label Access Rights. It is a narrower property than Rights (elements namespace) and Rights (terms namespace). A suggested value is Rights Statement."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/accessRights" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "accessRights" ;
+    dcmi:narrowsProperty dcmi:elements11-rights ;
+    dcmi:narrowsProperty dcmi:rights ;
+    dcmi:suggestsRange dcmi:RightsStatement .
+
+dcmi:accrualMethod a dcmi:PropertyTerm ;
+    rdfs:label "Accrual Method"@en ;
+    skos:definition "DCMI property published under the label Accrual Method. A suggested value is Method of Accrual. A suggested subject is Collection."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/accrualMethod" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "accrualMethod" ;
+    dcmi:suggestsRange dcmi:MethodOfAccrual ;
+    dcmi:hasDomain dcmi:Collection .
+
+dcmi:accrualPeriodicity a dcmi:PropertyTerm ;
+    rdfs:label "Accrual Periodicity"@en ;
+    skos:definition "DCMI property published under the label Accrual Periodicity. A suggested value is Frequency. A suggested subject is Collection."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/accrualPeriodicity" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "accrualPeriodicity" ;
+    dcmi:suggestsRange dcmi:Frequency ;
+    dcmi:hasDomain dcmi:Collection .
+
+dcmi:accrualPolicy a dcmi:PropertyTerm ;
+    rdfs:label "Accrual Policy"@en ;
+    skos:definition "DCMI property published under the label Accrual Policy. A suggested value is Policy. A suggested subject is Collection."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/accrualPolicy" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "accrualPolicy" ;
+    dcmi:suggestsRange dcmi:Policy ;
+    dcmi:hasDomain dcmi:Collection .
+
+dcmi:alternative a dcmi:LiteralRangedProperty ;
+    rdfs:label "Alternative Title"@en ;
+    skos:definition "DCMI property published under the label Alternative Title. It is a narrower property than Title (elements namespace) and Title (terms namespace). The recommendation gives the value a literal range."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/alternative" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "alternative" ;
+    dcmi:narrowsProperty dcmi:elements11-title ;
+    dcmi:narrowsProperty dcmi:title ;
+    dcmi:literalRangeUri "http://www.w3.org/2000/01/rdf-schema#Literal" .
+
+dcmi:audience a dcmi:PropertyTerm ;
+    rdfs:label "Audience"@en ;
+    skos:definition "DCMI property published under the label Audience. A suggested value is Agent Class."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/audience" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "audience" ;
+    dcmi:suggestsRange dcmi:AgentClass .
+
+dcmi:available a dcmi:LiteralRangedProperty ;
+    rdfs:label "Date Available"@en ;
+    skos:definition "DCMI property published under the label Date Available. It is a narrower property than Date (elements namespace) and Date (terms namespace). The recommendation gives the value a literal range."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/available" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "available" ;
+    dcmi:narrowsProperty dcmi:elements11-date ;
+    dcmi:narrowsProperty dcmi:date ;
+    dcmi:literalRangeUri "http://www.w3.org/2000/01/rdf-schema#Literal" .
+
+dcmi:bibliographicCitation a dcmi:LiteralRangedProperty ;
+    rdfs:label "Bibliographic Citation"@en ;
+    skos:definition "DCMI property published under the label Bibliographic Citation. It is a narrower property than Identifier (elements namespace) and Identifier (terms namespace). The recommendation gives the value a literal range."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/bibliographicCitation" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "bibliographicCitation" ;
+    dcmi:narrowsProperty dcmi:elements11-identifier ;
+    dcmi:narrowsProperty dcmi:identifier ;
+    dcmi:literalRangeUri "http://www.w3.org/2000/01/rdf-schema#Literal" .
+
+dcmi:conformsTo a dcmi:PropertyTerm ;
+    rdfs:label "Conforms To"@en ;
+    skos:definition "DCMI property published under the label Conforms To. It is a narrower property than Relation (elements namespace) and Relation (terms namespace). A suggested value is Standard."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/conformsTo" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "conformsTo" ;
+    dcmi:narrowsProperty dcmi:elements11-relation ;
+    dcmi:narrowsProperty dcmi:relation ;
+    dcmi:suggestsRange dcmi:Standard .
+
+dcmi:contributor a dcmi:PropertyTerm ;
+    rdfs:label "Contributor"@en ;
+    skos:definition "DCMI property published under the label Contributor. It is a narrower property than Contributor. A suggested value is Agent."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/contributor" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "contributor" ;
+    dcmi:narrowsProperty dcmi:elements11-contributor ;
+    dcmi:suggestsRange dcmi:Agent .
+
+dcmi:coverage a dcmi:PropertyTerm ;
+    rdfs:label "Coverage"@en ;
+    skos:definition "DCMI property published under the label Coverage. It is a narrower property than Coverage. A suggested value is Location or DCMI Period or Jurisdiction."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/coverage" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "coverage" ;
+    dcmi:narrowsProperty dcmi:elements11-coverage ;
+    dcmi:suggestsRange dcmi:Location ;
+    dcmi:suggestsRange dcmi:Period ;
+    dcmi:suggestsRange dcmi:Jurisdiction .
+
+dcmi:created a dcmi:LiteralRangedProperty ;
+    rdfs:label "Date Created"@en ;
+    skos:definition "DCMI property published under the label Date Created. It is a narrower property than Date (elements namespace) and Date (terms namespace). The recommendation gives the value a literal range."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/created" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "created" ;
+    dcmi:narrowsProperty dcmi:elements11-date ;
+    dcmi:narrowsProperty dcmi:date ;
+    dcmi:literalRangeUri "http://www.w3.org/2000/01/rdf-schema#Literal" .
+
+dcmi:creator a dcmi:PropertyTerm ;
+    rdfs:label "Creator"@en ;
+    skos:definition "DCMI property published under the label Creator. It is a narrower property than Creator and Contributor. A suggested value is Agent."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/creator" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "creator" ;
+    dcmi:narrowsProperty dcmi:elements11-creator ;
+    dcmi:narrowsProperty dcmi:contributor ;
+    dcmi:suggestsRange dcmi:Agent ;
+    dcmi:notedEquivalentUri "http://xmlns.com/foaf/0.1/maker" .
+
+dcmi:date a dcmi:LiteralRangedProperty ;
+    rdfs:label "Date"@en ;
+    skos:definition "DCMI property published under the label Date. It is a narrower property than Date. The recommendation gives the value a literal range."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/date" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "date" ;
+    dcmi:narrowsProperty dcmi:elements11-date ;
+    dcmi:literalRangeUri "http://www.w3.org/2000/01/rdf-schema#Literal" .
+
+dcmi:dateAccepted a dcmi:LiteralRangedProperty ;
+    rdfs:label "Date Accepted"@en ;
+    skos:definition "DCMI property published under the label Date Accepted. It is a narrower property than Date (elements namespace) and Date (terms namespace). The recommendation gives the value a literal range."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/dateAccepted" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "dateAccepted" ;
+    dcmi:narrowsProperty dcmi:elements11-date ;
+    dcmi:narrowsProperty dcmi:date ;
+    dcmi:literalRangeUri "http://www.w3.org/2000/01/rdf-schema#Literal" .
+
+dcmi:dateCopyrighted a dcmi:LiteralRangedProperty ;
+    rdfs:label "Date Copyrighted"@en ;
+    skos:definition "DCMI property published under the label Date Copyrighted. It is a narrower property than Date (elements namespace) and Date (terms namespace). The recommendation gives the value a literal range."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/dateCopyrighted" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "dateCopyrighted" ;
+    dcmi:narrowsProperty dcmi:elements11-date ;
+    dcmi:narrowsProperty dcmi:date ;
+    dcmi:literalRangeUri "http://www.w3.org/2000/01/rdf-schema#Literal" .
+
+dcmi:dateSubmitted a dcmi:LiteralRangedProperty ;
+    rdfs:label "Date Submitted"@en ;
+    skos:definition "DCMI property published under the label Date Submitted. It is a narrower property than Date (elements namespace) and Date (terms namespace). The recommendation gives the value a literal range."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/dateSubmitted" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "dateSubmitted" ;
+    dcmi:narrowsProperty dcmi:elements11-date ;
+    dcmi:narrowsProperty dcmi:date ;
+    dcmi:literalRangeUri "http://www.w3.org/2000/01/rdf-schema#Literal" .
+
+dcmi:description a dcmi:PropertyTerm ;
+    rdfs:label "Description"@en ;
+    skos:definition "DCMI property published under the label Description. It is a narrower property than Description."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/description" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "description" ;
+    dcmi:narrowsProperty dcmi:elements11-description .
+
+dcmi:educationLevel a dcmi:PropertyTerm ;
+    rdfs:label "Audience Education Level"@en ;
+    skos:definition "DCMI property published under the label Audience Education Level. It is a narrower property than Audience. A suggested value is Agent Class."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/educationLevel" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "educationLevel" ;
+    dcmi:narrowsProperty dcmi:audience ;
+    dcmi:suggestsRange dcmi:AgentClass .
+
+dcmi:extent a dcmi:PropertyTerm ;
+    rdfs:label "Extent"@en ;
+    skos:definition "DCMI property published under the label Extent. It is a narrower property than Format (elements namespace) and Format (terms namespace). A suggested value is Size or Duration."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/extent" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "extent" ;
+    dcmi:narrowsProperty dcmi:elements11-format ;
+    dcmi:narrowsProperty dcmi:format ;
+    dcmi:suggestsRange dcmi:SizeOrDuration .
+
+dcmi:format a dcmi:PropertyTerm ;
+    rdfs:label "Format"@en ;
+    skos:definition "DCMI property published under the label Format. It is a narrower property than Format. A suggested value is Media Type."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/format" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "format" ;
+    dcmi:narrowsProperty dcmi:elements11-format ;
+    dcmi:suggestsRange dcmi:MediaType ;
+    dcmi:notedRangeUri "http://purl.org/dc/terms/Extent" .
+
+dcmi:hasFormat a dcmi:PropertyTerm ;
+    rdfs:label "Has Format"@en ;
+    skos:definition "DCMI property published under the label Has Format. It is a narrower property than Relation (elements namespace) and Relation (terms namespace)."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/hasFormat" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "hasFormat" ;
+    dcmi:narrowsProperty dcmi:elements11-relation ;
+    dcmi:narrowsProperty dcmi:relation .
+
+dcmi:hasPart a dcmi:PropertyTerm ;
+    rdfs:label "Has Part"@en ;
+    skos:definition "DCMI property published under the label Has Part. It is a narrower property than Relation (elements namespace) and Relation (terms namespace)."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/hasPart" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "hasPart" ;
+    dcmi:narrowsProperty dcmi:elements11-relation ;
+    dcmi:narrowsProperty dcmi:relation .
+
+dcmi:hasVersion a dcmi:PropertyTerm ;
+    rdfs:label "Has Version"@en ;
+    skos:definition "DCMI property published under the label Has Version. It is a narrower property than Relation (elements namespace) and Relation (terms namespace)."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/hasVersion" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "hasVersion" ;
+    dcmi:narrowsProperty dcmi:elements11-relation ;
+    dcmi:narrowsProperty dcmi:relation .
+
+dcmi:identifier a dcmi:LiteralRangedProperty ;
+    rdfs:label "Identifier"@en ;
+    skos:definition "DCMI property published under the label Identifier. It is a narrower property than Identifier. The recommendation gives the value a literal range."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/identifier" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "identifier" ;
+    dcmi:narrowsProperty dcmi:elements11-identifier ;
+    dcmi:literalRangeUri "http://www.w3.org/2000/01/rdf-schema#Literal" .
+
+dcmi:instructionalMethod a dcmi:PropertyTerm ;
+    rdfs:label "Instructional Method"@en ;
+    skos:definition "DCMI property published under the label Instructional Method. A suggested value is Method of Instruction."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/instructionalMethod" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "instructionalMethod" ;
+    dcmi:suggestsRange dcmi:MethodOfInstruction .
+
+dcmi:isFormatOf a dcmi:PropertyTerm ;
+    rdfs:label "Is Format Of"@en ;
+    skos:definition "DCMI property published under the label Is Format Of. It is a narrower property than Relation (elements namespace) and Relation (terms namespace)."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/isFormatOf" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "isFormatOf" ;
+    dcmi:narrowsProperty dcmi:elements11-relation ;
+    dcmi:narrowsProperty dcmi:relation .
+
+dcmi:isPartOf a dcmi:PropertyTerm ;
+    rdfs:label "Is Part Of"@en ;
+    skos:definition "DCMI property published under the label Is Part Of. It is a narrower property than Relation (elements namespace) and Relation (terms namespace)."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/isPartOf" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "isPartOf" ;
+    dcmi:narrowsProperty dcmi:elements11-relation ;
+    dcmi:narrowsProperty dcmi:relation .
+
+dcmi:isReferencedBy a dcmi:PropertyTerm ;
+    rdfs:label "Is Referenced By"@en ;
+    skos:definition "DCMI property published under the label Is Referenced By. It is a narrower property than Relation (elements namespace) and Relation (terms namespace)."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/isReferencedBy" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "isReferencedBy" ;
+    dcmi:narrowsProperty dcmi:elements11-relation ;
+    dcmi:narrowsProperty dcmi:relation .
+
+dcmi:isReplacedBy a dcmi:PropertyTerm ;
+    rdfs:label "Is Replaced By"@en ;
+    skos:definition "DCMI property published under the label Is Replaced By. It is a narrower property than Relation (elements namespace) and Relation (terms namespace)."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/isReplacedBy" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "isReplacedBy" ;
+    dcmi:narrowsProperty dcmi:elements11-relation ;
+    dcmi:narrowsProperty dcmi:relation .
+
+dcmi:isRequiredBy a dcmi:PropertyTerm ;
+    rdfs:label "Is Required By"@en ;
+    skos:definition "DCMI property published under the label Is Required By. It is a narrower property than Relation (elements namespace) and Relation (terms namespace)."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/isRequiredBy" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "isRequiredBy" ;
+    dcmi:narrowsProperty dcmi:elements11-relation ;
+    dcmi:narrowsProperty dcmi:relation .
+
+dcmi:issued a dcmi:LiteralRangedProperty ;
+    rdfs:label "Date Issued"@en ;
+    skos:definition "DCMI property published under the label Date Issued. It is a narrower property than Date (elements namespace) and Date (terms namespace). The recommendation gives the value a literal range."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/issued" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "issued" ;
+    dcmi:narrowsProperty dcmi:elements11-date ;
+    dcmi:narrowsProperty dcmi:date ;
+    dcmi:literalRangeUri "http://www.w3.org/2000/01/rdf-schema#Literal" .
+
+dcmi:isVersionOf a dcmi:PropertyTerm ;
+    rdfs:label "Is Version Of"@en ;
+    skos:definition "DCMI property published under the label Is Version Of. It is a narrower property than Relation (elements namespace) and Relation (terms namespace)."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/isVersionOf" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "isVersionOf" ;
+    dcmi:narrowsProperty dcmi:elements11-relation ;
+    dcmi:narrowsProperty dcmi:relation .
+
+dcmi:language a dcmi:PropertyTerm ;
+    rdfs:label "Language"@en ;
+    skos:definition "DCMI property published under the label Language. It is a narrower property than Language. A suggested value is Linguistic System."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/language" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "language" ;
+    dcmi:narrowsProperty dcmi:elements11-language ;
+    dcmi:suggestsRange dcmi:LinguisticSystem .
+
+dcmi:license a dcmi:PropertyTerm ;
+    rdfs:label "License"@en ;
+    skos:definition "DCMI property published under the label License. It is a narrower property than Rights (elements namespace) and Rights (terms namespace). A suggested value is License Document."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/license" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "license" ;
+    dcmi:narrowsProperty dcmi:elements11-rights ;
+    dcmi:narrowsProperty dcmi:rights ;
+    dcmi:suggestsRange dcmi:LicenseDocument .
+
+dcmi:mediator a dcmi:PropertyTerm ;
+    rdfs:label "Mediator"@en ;
+    skos:definition "DCMI property published under the label Mediator. It is a narrower property than Audience. A suggested value is Agent Class."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/mediator" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "mediator" ;
+    dcmi:narrowsProperty dcmi:audience ;
+    dcmi:suggestsRange dcmi:AgentClass .
+
+dcmi:medium a dcmi:PropertyTerm ;
+    rdfs:label "Medium"@en ;
+    skos:definition "DCMI property published under the label Medium. It is a narrower property than Format (elements namespace) and Format (terms namespace). A suggested value is Physical Medium. A suggested subject is Physical Resource."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/medium" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "medium" ;
+    dcmi:narrowsProperty dcmi:elements11-format ;
+    dcmi:narrowsProperty dcmi:format ;
+    dcmi:suggestsRange dcmi:PhysicalMedium ;
+    dcmi:suggestsDomain dcmi:PhysicalResource .
+
+dcmi:modified a dcmi:LiteralRangedProperty ;
+    rdfs:label "Date Modified"@en ;
+    skos:definition "DCMI property published under the label Date Modified. It is a narrower property than Date (elements namespace) and Date (terms namespace). The recommendation gives the value a literal range."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/modified" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "modified" ;
+    dcmi:narrowsProperty dcmi:elements11-date ;
+    dcmi:narrowsProperty dcmi:date ;
+    dcmi:literalRangeUri "http://www.w3.org/2000/01/rdf-schema#Literal" .
+
+dcmi:provenance a dcmi:PropertyTerm ;
+    rdfs:label "Provenance"@en ;
+    skos:definition "DCMI property published under the label Provenance. A suggested value is Provenance Statement."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/provenance" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "provenance" ;
+    dcmi:suggestsRange dcmi:ProvenanceStatement .
+
+dcmi:publisher a dcmi:PropertyTerm ;
+    rdfs:label "Publisher"@en ;
+    skos:definition "DCMI property published under the label Publisher. It is a narrower property than Publisher. A suggested value is Agent."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/publisher" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "publisher" ;
+    dcmi:narrowsProperty dcmi:elements11-publisher ;
+    dcmi:suggestsRange dcmi:Agent .
+
+dcmi:references a dcmi:PropertyTerm ;
+    rdfs:label "References"@en ;
+    skos:definition "DCMI property published under the label References. It is a narrower property than Relation (elements namespace) and Relation (terms namespace)."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/references" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "references" ;
+    dcmi:narrowsProperty dcmi:elements11-relation ;
+    dcmi:narrowsProperty dcmi:relation .
+
+dcmi:relation a dcmi:PropertyTerm ;
+    rdfs:label "Relation"@en ;
+    skos:definition "DCMI property published under the label Relation. It is a narrower property than Relation."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/relation" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "relation" ;
+    dcmi:narrowsProperty dcmi:elements11-relation .
+
+dcmi:replaces a dcmi:PropertyTerm ;
+    rdfs:label "Replaces"@en ;
+    skos:definition "DCMI property published under the label Replaces. It is a narrower property than Relation (elements namespace) and Relation (terms namespace)."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/replaces" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "replaces" ;
+    dcmi:narrowsProperty dcmi:elements11-relation ;
+    dcmi:narrowsProperty dcmi:relation .
+
+dcmi:requires a dcmi:PropertyTerm ;
+    rdfs:label "Requires"@en ;
+    skos:definition "DCMI property published under the label Requires. It is a narrower property than Relation (elements namespace) and Relation (terms namespace)."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/requires" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "requires" ;
+    dcmi:narrowsProperty dcmi:elements11-relation ;
+    dcmi:narrowsProperty dcmi:relation .
+
+dcmi:rights a dcmi:PropertyTerm ;
+    rdfs:label "Rights"@en ;
+    skos:definition "DCMI property published under the label Rights. It is a narrower property than Rights. A suggested value is Rights Statement."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/rights" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "rights" ;
+    dcmi:narrowsProperty dcmi:elements11-rights ;
+    dcmi:suggestsRange dcmi:RightsStatement .
+
+dcmi:rightsHolder a dcmi:PropertyTerm ;
+    rdfs:label "Rights Holder"@en ;
+    skos:definition "DCMI property published under the label Rights Holder. A suggested value is Agent."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/rightsHolder" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "rightsHolder" ;
+    dcmi:suggestsRange dcmi:Agent .
+
+dcmi:source a dcmi:PropertyTerm ;
+    rdfs:label "Source"@en ;
+    skos:definition "DCMI property published under the label Source. It is a narrower property than Source and Relation."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/source" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "source" ;
+    dcmi:narrowsProperty dcmi:elements11-source ;
+    dcmi:narrowsProperty dcmi:relation .
+
+dcmi:spatial a dcmi:PropertyTerm ;
+    rdfs:label "Spatial Coverage"@en ;
+    skos:definition "DCMI property published under the label Spatial Coverage. It is a narrower property than Coverage (elements namespace) and Coverage (terms namespace). A suggested value is Location."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/spatial" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "spatial" ;
+    dcmi:narrowsProperty dcmi:elements11-coverage ;
+    dcmi:narrowsProperty dcmi:coverage ;
+    dcmi:suggestsRange dcmi:Location .
+
+dcmi:subject a dcmi:PropertyTerm ;
+    rdfs:label "Subject"@en ;
+    skos:definition "DCMI property published under the label Subject. It is a narrower property than Subject."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/subject" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "subject" ;
+    dcmi:narrowsProperty dcmi:elements11-subject .
+
+dcmi:tableOfContents a dcmi:PropertyTerm ;
+    rdfs:label "Table Of Contents"@en ;
+    skos:definition "DCMI property published under the label Table Of Contents. It is a narrower property than Description (elements namespace) and Description (terms namespace)."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/tableOfContents" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "tableOfContents" ;
+    dcmi:narrowsProperty dcmi:elements11-description ;
+    dcmi:narrowsProperty dcmi:description .
+
+dcmi:temporal a dcmi:PropertyTerm ;
+    rdfs:label "Temporal Coverage"@en ;
+    skos:definition "DCMI property published under the label Temporal Coverage. It is a narrower property than Coverage (elements namespace) and Coverage (terms namespace). A suggested value is Period of Time."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/temporal" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "temporal" ;
+    dcmi:narrowsProperty dcmi:elements11-coverage ;
+    dcmi:narrowsProperty dcmi:coverage ;
+    dcmi:suggestsRange dcmi:PeriodOfTime .
+
+dcmi:title a dcmi:LiteralRangedProperty ;
+    rdfs:label "Title"@en ;
+    skos:definition "DCMI property published under the label Title. It is a narrower property than Title. The recommendation gives the value a literal range."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/title" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "title" ;
+    dcmi:narrowsProperty dcmi:elements11-title ;
+    dcmi:literalRangeUri "http://www.w3.org/2000/01/rdf-schema#Literal" .
+
+dcmi:type a dcmi:PropertyTerm ;
+    rdfs:label "Type"@en ;
+    skos:definition "DCMI property published under the label Type. It is a narrower property than Type."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/type" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "type" ;
+    dcmi:narrowsProperty dcmi:elements11-type .
+
+dcmi:valid a dcmi:LiteralRangedProperty ;
+    rdfs:label "Date Valid"@en ;
+    skos:definition "DCMI property published under the label Date Valid. It is a narrower property than Date (elements namespace) and Date (terms namespace). The recommendation gives the value a literal range."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/valid" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "valid" ;
+    dcmi:narrowsProperty dcmi:elements11-date ;
+    dcmi:narrowsProperty dcmi:date ;
+    dcmi:literalRangeUri "http://www.w3.org/2000/01/rdf-schema#Literal" .
+
+dcmi:elements11-contributor a dcmi:ElementProperty ;
+    rdfs:label "Contributor"@en ;
+    skos:definition "DCMI property published under the label Contributor."@en ;
+    dcmi:termUri "http://purl.org/dc/elements/1.1/contributor" ;
+    dcmi:inNamespace dcmi:ns_elements11 ;
+    cov:clauseNumber "elements11-contributor" .
+
+dcmi:elements11-coverage a dcmi:ElementProperty ;
+    rdfs:label "Coverage"@en ;
+    skos:definition "DCMI property published under the label Coverage."@en ;
+    dcmi:termUri "http://purl.org/dc/elements/1.1/coverage" ;
+    dcmi:inNamespace dcmi:ns_elements11 ;
+    cov:clauseNumber "elements11-coverage" .
+
+dcmi:elements11-creator a dcmi:ElementProperty ;
+    rdfs:label "Creator"@en ;
+    skos:definition "DCMI property published under the label Creator."@en ;
+    dcmi:termUri "http://purl.org/dc/elements/1.1/creator" ;
+    dcmi:inNamespace dcmi:ns_elements11 ;
+    cov:clauseNumber "elements11-creator" .
+
+dcmi:elements11-date a dcmi:ElementProperty ;
+    rdfs:label "Date"@en ;
+    skos:definition "DCMI property published under the label Date."@en ;
+    dcmi:termUri "http://purl.org/dc/elements/1.1/date" ;
+    dcmi:inNamespace dcmi:ns_elements11 ;
+    cov:clauseNumber "elements11-date" .
+
+dcmi:elements11-description a dcmi:ElementProperty ;
+    rdfs:label "Description"@en ;
+    skos:definition "DCMI property published under the label Description."@en ;
+    dcmi:termUri "http://purl.org/dc/elements/1.1/description" ;
+    dcmi:inNamespace dcmi:ns_elements11 ;
+    cov:clauseNumber "elements11-description" .
+
+dcmi:elements11-format a dcmi:ElementProperty ;
+    rdfs:label "Format"@en ;
+    skos:definition "DCMI property published under the label Format."@en ;
+    dcmi:termUri "http://purl.org/dc/elements/1.1/format" ;
+    dcmi:inNamespace dcmi:ns_elements11 ;
+    cov:clauseNumber "elements11-format" .
+
+dcmi:elements11-identifier a dcmi:ElementProperty ;
+    rdfs:label "Identifier"@en ;
+    skos:definition "DCMI property published under the label Identifier."@en ;
+    dcmi:termUri "http://purl.org/dc/elements/1.1/identifier" ;
+    dcmi:inNamespace dcmi:ns_elements11 ;
+    cov:clauseNumber "elements11-identifier" .
+
+dcmi:elements11-language a dcmi:ElementProperty ;
+    rdfs:label "Language"@en ;
+    skos:definition "DCMI property published under the label Language."@en ;
+    dcmi:termUri "http://purl.org/dc/elements/1.1/language" ;
+    dcmi:inNamespace dcmi:ns_elements11 ;
+    cov:clauseNumber "elements11-language" .
+
+dcmi:elements11-publisher a dcmi:ElementProperty ;
+    rdfs:label "Publisher"@en ;
+    skos:definition "DCMI property published under the label Publisher."@en ;
+    dcmi:termUri "http://purl.org/dc/elements/1.1/publisher" ;
+    dcmi:inNamespace dcmi:ns_elements11 ;
+    cov:clauseNumber "elements11-publisher" .
+
+dcmi:elements11-relation a dcmi:ElementProperty ;
+    rdfs:label "Relation"@en ;
+    skos:definition "DCMI property published under the label Relation."@en ;
+    dcmi:termUri "http://purl.org/dc/elements/1.1/relation" ;
+    dcmi:inNamespace dcmi:ns_elements11 ;
+    cov:clauseNumber "elements11-relation" .
+
+dcmi:elements11-rights a dcmi:ElementProperty ;
+    rdfs:label "Rights"@en ;
+    skos:definition "DCMI property published under the label Rights."@en ;
+    dcmi:termUri "http://purl.org/dc/elements/1.1/rights" ;
+    dcmi:inNamespace dcmi:ns_elements11 ;
+    cov:clauseNumber "elements11-rights" .
+
+dcmi:elements11-source a dcmi:ElementProperty ;
+    rdfs:label "Source"@en ;
+    skos:definition "DCMI property published under the label Source."@en ;
+    dcmi:termUri "http://purl.org/dc/elements/1.1/source" ;
+    dcmi:inNamespace dcmi:ns_elements11 ;
+    cov:clauseNumber "elements11-source" .
+
+dcmi:elements11-subject a dcmi:ElementProperty ;
+    rdfs:label "Subject"@en ;
+    skos:definition "DCMI property published under the label Subject."@en ;
+    dcmi:termUri "http://purl.org/dc/elements/1.1/subject" ;
+    dcmi:inNamespace dcmi:ns_elements11 ;
+    cov:clauseNumber "elements11-subject" .
+
+dcmi:elements11-title a dcmi:ElementProperty ;
+    rdfs:label "Title"@en ;
+    skos:definition "DCMI property published under the label Title."@en ;
+    dcmi:termUri "http://purl.org/dc/elements/1.1/title" ;
+    dcmi:inNamespace dcmi:ns_elements11 ;
+    cov:clauseNumber "elements11-title" .
+
+dcmi:elements11-type a dcmi:ElementProperty ;
+    rdfs:label "Type"@en ;
+    skos:definition "DCMI property published under the label Type."@en ;
+    dcmi:termUri "http://purl.org/dc/elements/1.1/type" ;
+    dcmi:inNamespace dcmi:ns_elements11 ;
+    cov:clauseNumber "elements11-type" .
+
+dcmi:DCMIType a dcmi:VocabularyScheme ;
+    rdfs:label "DCMI Type Vocabulary"@en ;
+    skos:definition "DCMI vocabulary encoding scheme published under the label DCMI Type Vocabulary."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/DCMIType" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "DCMIType" ;
+    dcmi:seeAlsoUri "http://purl.org/dc/dcmitype/" .
+
+dcmi:DDC a dcmi:VocabularyScheme ;
+    rdfs:label "DDC"@en ;
+    skos:definition "DCMI vocabulary encoding scheme published under the label DDC."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/DDC" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "DDC" ;
+    dcmi:seeAlsoUri "http://www.oclc.org/dewey/" .
+
+dcmi:IMT a dcmi:VocabularyScheme ;
+    rdfs:label "IMT"@en ;
+    skos:definition "DCMI vocabulary encoding scheme published under the label IMT."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/IMT" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "IMT" ;
+    dcmi:seeAlsoUri "http://www.iana.org/assignments/media-types/" .
+
+dcmi:LCC a dcmi:VocabularyScheme ;
+    rdfs:label "LCC"@en ;
+    skos:definition "DCMI vocabulary encoding scheme published under the label LCC."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/LCC" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "LCC" ;
+    dcmi:seeAlsoUri "http://lcweb.loc.gov/catdir/cpso/lcco/lcco.html" .
+
+dcmi:LCSH a dcmi:VocabularyScheme ;
+    rdfs:label "LCSH"@en ;
+    skos:definition "DCMI vocabulary encoding scheme published under the label LCSH."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/LCSH" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "LCSH" .
+
+dcmi:MESH a dcmi:VocabularyScheme ;
+    rdfs:label "MeSH"@en ;
+    skos:definition "DCMI vocabulary encoding scheme published under the label MeSH."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/MESH" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "MESH" ;
+    dcmi:seeAlsoUri "http://www.nlm.nih.gov/mesh/meshhome.html" .
+
+dcmi:NLM a dcmi:VocabularyScheme ;
+    rdfs:label "NLM"@en ;
+    skos:definition "DCMI vocabulary encoding scheme published under the label NLM."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/NLM" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "NLM" ;
+    dcmi:seeAlsoUri "http://wwwcf.nlm.nih.gov/class/" .
+
+dcmi:TGN a dcmi:VocabularyScheme ;
+    rdfs:label "TGN"@en ;
+    skos:definition "DCMI vocabulary encoding scheme published under the label TGN."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/TGN" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "TGN" ;
+    dcmi:seeAlsoUri "http://www.getty.edu/research/tools/vocabulary/tgn/index.html" .
+
+dcmi:UDC a dcmi:VocabularyScheme ;
+    rdfs:label "UDC"@en ;
+    skos:definition "DCMI vocabulary encoding scheme published under the label UDC."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/UDC" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "UDC" ;
+    dcmi:seeAlsoUri "http://www.udcc.org/" .
+
+dcmi:Box a dcmi:SyntaxEncodingScheme ;
+    rdfs:label "DCMI Box"@en ;
+    skos:definition "DCMI syntax encoding scheme published under the label DCMI Box."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/Box" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "Box" ;
+    dcmi:seeAlsoUri "https://www.dublincore.org/specifications/dublin-core/dcmi-box/" .
+
+dcmi:ISO3166 a dcmi:SyntaxEncodingScheme ;
+    rdfs:label "ISO 3166"@en ;
+    skos:definition "DCMI syntax encoding scheme published under the label ISO 3166."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/ISO3166" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "ISO3166" ;
+    dcmi:seeAlsoUri "https://www.iso.org/obp/ui/#search" .
+
+dcmi:ISO639-2 a dcmi:SyntaxEncodingScheme ;
+    rdfs:label "ISO 639-2"@en ;
+    skos:definition "DCMI syntax encoding scheme published under the label ISO 639-2."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/ISO639-2" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "ISO639-2" ;
+    dcmi:seeAlsoUri "http://lcweb.loc.gov/standards/iso639-2/langhome.html" .
+
+dcmi:ISO639-3 a dcmi:SyntaxEncodingScheme ;
+    rdfs:label "ISO 639-3"@en ;
+    skos:definition "DCMI syntax encoding scheme published under the label ISO 639-3."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/ISO639-3" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "ISO639-3" ;
+    dcmi:seeAlsoUri "http://www.sil.org/iso639-3/" .
+
+dcmi:Period a dcmi:SyntaxEncodingScheme ;
+    rdfs:label "DCMI Period"@en ;
+    skos:definition "DCMI syntax encoding scheme published under the label DCMI Period."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/Period" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "Period" ;
+    dcmi:seeAlsoUri "https://www.dublincore.org/specifications/dublin-core/dcmi-period/" .
+
+dcmi:Point a dcmi:SyntaxEncodingScheme ;
+    rdfs:label "DCMI Point"@en ;
+    skos:definition "DCMI syntax encoding scheme published under the label DCMI Point."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/Point" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "Point" ;
+    dcmi:seeAlsoUri "https://www.dublincore.org/specifications/dublin-core/dcmi-point/" .
+
+dcmi:RFC1766 a dcmi:SyntaxEncodingScheme ;
+    rdfs:label "RFC 1766"@en ;
+    skos:definition "DCMI syntax encoding scheme published under the label RFC 1766."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/RFC1766" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "RFC1766" ;
+    dcmi:seeAlsoUri "http://www.ietf.org/rfc/rfc1766.txt" .
+
+dcmi:RFC3066 a dcmi:SyntaxEncodingScheme ;
+    rdfs:label "RFC 3066"@en ;
+    skos:definition "DCMI syntax encoding scheme published under the label RFC 3066."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/RFC3066" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "RFC3066" ;
+    dcmi:seeAlsoUri "http://www.ietf.org/rfc/rfc3066.txt" .
+
+dcmi:RFC4646 a dcmi:SyntaxEncodingScheme ;
+    rdfs:label "RFC 4646"@en ;
+    skos:definition "DCMI syntax encoding scheme published under the label RFC 4646."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/RFC4646" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "RFC4646" ;
+    dcmi:seeAlsoUri "http://www.ietf.org/rfc/rfc4646.txt" .
+
+dcmi:RFC5646 a dcmi:SyntaxEncodingScheme ;
+    rdfs:label "RFC 5646"@en ;
+    skos:definition "DCMI syntax encoding scheme published under the label RFC 5646."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/RFC5646" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "RFC5646" ;
+    dcmi:seeAlsoUri "http://www.ietf.org/rfc/rfc5646.txt" ;
+    dcmi:valueClass <https://hiltonroscoe.com/ns/gufo/bcp47#LanguageTag> .
+
+dcmi:URI a dcmi:SyntaxEncodingScheme ;
+    rdfs:label "URI"@en ;
+    skos:definition "DCMI syntax encoding scheme published under the label URI."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/URI" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "URI" ;
+    dcmi:seeAlsoUri "http://www.ietf.org/rfc/rfc3986.txt" ;
+    dcmi:valueClass <https://hiltonroscoe.com/ns/gufo/uri#URI> .
+
+dcmi:W3CDTF a dcmi:SyntaxEncodingScheme ;
+    rdfs:label "W3C-DTF"@en ;
+    skos:definition "DCMI syntax encoding scheme published under the label W3C-DTF."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/W3CDTF" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "W3CDTF" ;
+    dcmi:seeAlsoUri "http://www.w3.org/TR/NOTE-datetime" .
+
+dcmi:Agent a dcmi:ClassTerm ;
+    rdfs:label "Agent"@en ;
+    skos:definition "DCMI class published under the label Agent."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/Agent" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "Agent" ;
+    dcmi:instanceOfTerm dcmi:AgentClass .
+
+dcmi:AgentClass a dcmi:ClassTerm ;
+    rdfs:label "Agent Class"@en ;
+    skos:definition "DCMI class published under the label Agent Class."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/AgentClass" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "AgentClass" ;
+    dcmi:rdfSuperclassUri "http://www.w3.org/2000/01/rdf-schema#Class" .
+
+dcmi:BibliographicResource a dcmi:ClassTerm ;
+    rdfs:label "Bibliographic Resource"@en ;
+    skos:definition "DCMI class published under the label Bibliographic Resource."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/BibliographicResource" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "BibliographicResource" .
+
+dcmi:FileFormat a dcmi:ClassTerm ;
+    rdfs:label "File Format"@en ;
+    skos:definition "DCMI class published under the label File Format. The recommendation places it under Media Type."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/FileFormat" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "FileFormat" ;
+    dcmi:narrowsClass dcmi:MediaType .
+
+dcmi:Frequency a dcmi:ClassTerm ;
+    rdfs:label "Frequency"@en ;
+    skos:definition "DCMI class published under the label Frequency."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/Frequency" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "Frequency" .
+
+dcmi:Jurisdiction a dcmi:ClassTerm ;
+    rdfs:label "Jurisdiction"@en ;
+    skos:definition "DCMI class published under the label Jurisdiction. The recommendation places it under Location, Period, or Jurisdiction."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/Jurisdiction" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "Jurisdiction" ;
+    dcmi:narrowsClass dcmi:LocationPeriodOrJurisdiction .
+
+dcmi:LicenseDocument a dcmi:ClassTerm ;
+    rdfs:label "License Document"@en ;
+    skos:definition "DCMI class published under the label License Document. The recommendation places it under Rights Statement."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/LicenseDocument" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "LicenseDocument" ;
+    dcmi:narrowsClass dcmi:RightsStatement .
+
+dcmi:LinguisticSystem a dcmi:ClassTerm ;
+    rdfs:label "Linguistic System"@en ;
+    skos:definition "DCMI class published under the label Linguistic System."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/LinguisticSystem" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "LinguisticSystem" .
+
+dcmi:Location a dcmi:ClassTerm ;
+    rdfs:label "Location"@en ;
+    skos:definition "DCMI class published under the label Location. The recommendation places it under Location, Period, or Jurisdiction."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/Location" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "Location" ;
+    dcmi:narrowsClass dcmi:LocationPeriodOrJurisdiction .
+
+dcmi:LocationPeriodOrJurisdiction a dcmi:ClassTerm ;
+    rdfs:label "Location, Period, or Jurisdiction"@en ;
+    skos:definition "DCMI class published under the label Location, Period, or Jurisdiction."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/LocationPeriodOrJurisdiction" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "LocationPeriodOrJurisdiction" .
+
+dcmi:MediaType a dcmi:ClassTerm ;
+    rdfs:label "Media Type"@en ;
+    skos:definition "DCMI class published under the label Media Type. The recommendation places it under Media Type or Extent."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/MediaType" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "MediaType" ;
+    dcmi:narrowsClass dcmi:MediaTypeOrExtent .
+
+dcmi:MediaTypeOrExtent a dcmi:ClassTerm ;
+    rdfs:label "Media Type or Extent"@en ;
+    skos:definition "DCMI class published under the label Media Type or Extent."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/MediaTypeOrExtent" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "MediaTypeOrExtent" .
+
+dcmi:MethodOfAccrual a dcmi:ClassTerm ;
+    rdfs:label "Method of Accrual"@en ;
+    skos:definition "DCMI class published under the label Method of Accrual."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/MethodOfAccrual" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "MethodOfAccrual" .
+
+dcmi:MethodOfInstruction a dcmi:ClassTerm ;
+    rdfs:label "Method of Instruction"@en ;
+    skos:definition "DCMI class published under the label Method of Instruction."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/MethodOfInstruction" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "MethodOfInstruction" .
+
+dcmi:PeriodOfTime a dcmi:ClassTerm ;
+    rdfs:label "Period of Time"@en ;
+    skos:definition "DCMI class published under the label Period of Time. The recommendation places it under Location, Period, or Jurisdiction."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/PeriodOfTime" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "PeriodOfTime" ;
+    dcmi:narrowsClass dcmi:LocationPeriodOrJurisdiction .
+
+dcmi:PhysicalMedium a dcmi:ClassTerm ;
+    rdfs:label "Physical Medium"@en ;
+    skos:definition "DCMI class published under the label Physical Medium. The recommendation places it under Media Type."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/PhysicalMedium" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "PhysicalMedium" ;
+    dcmi:narrowsClass dcmi:MediaType .
+
+dcmi:PhysicalResource a dcmi:ClassTerm ;
+    rdfs:label "Physical Resource"@en ;
+    skos:definition "DCMI class published under the label Physical Resource."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/PhysicalResource" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "PhysicalResource" .
+
+dcmi:Policy a dcmi:ClassTerm ;
+    rdfs:label "Policy"@en ;
+    skos:definition "DCMI class published under the label Policy."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/Policy" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "Policy" .
+
+dcmi:ProvenanceStatement a dcmi:ClassTerm ;
+    rdfs:label "Provenance Statement"@en ;
+    skos:definition "DCMI class published under the label Provenance Statement."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/ProvenanceStatement" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "ProvenanceStatement" .
+
+dcmi:RightsStatement a dcmi:ClassTerm ;
+    rdfs:label "Rights Statement"@en ;
+    skos:definition "DCMI class published under the label Rights Statement."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/RightsStatement" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "RightsStatement" .
+
+dcmi:SizeOrDuration a dcmi:ClassTerm ;
+    rdfs:label "Size or Duration"@en ;
+    skos:definition "DCMI class published under the label Size or Duration. The recommendation places it under Media Type or Extent."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/SizeOrDuration" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "SizeOrDuration" ;
+    dcmi:narrowsClass dcmi:MediaTypeOrExtent .
+
+dcmi:Standard a dcmi:ClassTerm ;
+    rdfs:label "Standard"@en ;
+    skos:definition "DCMI class published under the label Standard."@en ;
+    dcmi:termUri "http://purl.org/dc/terms/Standard" ;
+    dcmi:inNamespace dcmi:ns_terms ;
+    cov:clauseNumber "Standard" .
+
+dcmi:Collection a dcmi:ClassTerm ;
+    rdfs:label "Collection"@en ;
+    skos:definition "DCMI class published under the label Collection. It belongs to DCMI Type Vocabulary."@en ;
+    dcmi:termUri "http://purl.org/dc/dcmitype/Collection" ;
+    dcmi:inNamespace dcmi:ns_dcmitype ;
+    cov:clauseNumber "Collection" ;
+    dcmi:memberOfScheme dcmi:DCMIType .
+
+dcmi:Dataset a dcmi:ClassTerm ;
+    rdfs:label "Dataset"@en ;
+    skos:definition "DCMI class published under the label Dataset. It belongs to DCMI Type Vocabulary."@en ;
+    dcmi:termUri "http://purl.org/dc/dcmitype/Dataset" ;
+    dcmi:inNamespace dcmi:ns_dcmitype ;
+    cov:clauseNumber "Dataset" ;
+    dcmi:memberOfScheme dcmi:DCMIType .
+
+dcmi:Event a dcmi:ClassTerm ;
+    rdfs:label "Event"@en ;
+    skos:definition "DCMI class published under the label Event. It belongs to DCMI Type Vocabulary."@en ;
+    dcmi:termUri "http://purl.org/dc/dcmitype/Event" ;
+    dcmi:inNamespace dcmi:ns_dcmitype ;
+    cov:clauseNumber "Event" ;
+    dcmi:memberOfScheme dcmi:DCMIType .
+
+dcmi:Image a dcmi:ClassTerm ;
+    rdfs:label "Image"@en ;
+    skos:definition "DCMI class published under the label Image. It belongs to DCMI Type Vocabulary."@en ;
+    dcmi:termUri "http://purl.org/dc/dcmitype/Image" ;
+    dcmi:inNamespace dcmi:ns_dcmitype ;
+    cov:clauseNumber "Image" ;
+    dcmi:memberOfScheme dcmi:DCMIType .
+
+dcmi:InteractiveResource a dcmi:ClassTerm ;
+    rdfs:label "Interactive Resource"@en ;
+    skos:definition "DCMI class published under the label Interactive Resource. It belongs to DCMI Type Vocabulary."@en ;
+    dcmi:termUri "http://purl.org/dc/dcmitype/InteractiveResource" ;
+    dcmi:inNamespace dcmi:ns_dcmitype ;
+    cov:clauseNumber "InteractiveResource" ;
+    dcmi:memberOfScheme dcmi:DCMIType .
+
+dcmi:MovingImage a dcmi:ClassTerm ;
+    rdfs:label "Moving Image"@en ;
+    skos:definition "DCMI class published under the label Moving Image. The recommendation places it under Image. It belongs to DCMI Type Vocabulary."@en ;
+    dcmi:termUri "http://purl.org/dc/dcmitype/MovingImage" ;
+    dcmi:inNamespace dcmi:ns_dcmitype ;
+    cov:clauseNumber "MovingImage" ;
+    dcmi:narrowsClass dcmi:Image ;
+    dcmi:memberOfScheme dcmi:DCMIType .
+
+dcmi:PhysicalObject a dcmi:ClassTerm ;
+    rdfs:label "Physical Object"@en ;
+    skos:definition "DCMI class published under the label Physical Object. It belongs to DCMI Type Vocabulary."@en ;
+    dcmi:termUri "http://purl.org/dc/dcmitype/PhysicalObject" ;
+    dcmi:inNamespace dcmi:ns_dcmitype ;
+    cov:clauseNumber "PhysicalObject" ;
+    dcmi:memberOfScheme dcmi:DCMIType .
+
+dcmi:Service a dcmi:ClassTerm ;
+    rdfs:label "Service"@en ;
+    skos:definition "DCMI class published under the label Service. It belongs to DCMI Type Vocabulary."@en ;
+    dcmi:termUri "http://purl.org/dc/dcmitype/Service" ;
+    dcmi:inNamespace dcmi:ns_dcmitype ;
+    cov:clauseNumber "Service" ;
+    dcmi:memberOfScheme dcmi:DCMIType .
+
+dcmi:Software a dcmi:ClassTerm ;
+    rdfs:label "Software"@en ;
+    skos:definition "DCMI class published under the label Software. It belongs to DCMI Type Vocabulary."@en ;
+    dcmi:termUri "http://purl.org/dc/dcmitype/Software" ;
+    dcmi:inNamespace dcmi:ns_dcmitype ;
+    cov:clauseNumber "Software" ;
+    dcmi:memberOfScheme dcmi:DCMIType .
+
+dcmi:Sound a dcmi:ClassTerm ;
+    rdfs:label "Sound"@en ;
+    skos:definition "DCMI class published under the label Sound. It belongs to DCMI Type Vocabulary."@en ;
+    dcmi:termUri "http://purl.org/dc/dcmitype/Sound" ;
+    dcmi:inNamespace dcmi:ns_dcmitype ;
+    cov:clauseNumber "Sound" ;
+    dcmi:memberOfScheme dcmi:DCMIType .
+
+dcmi:StillImage a dcmi:ClassTerm ;
+    rdfs:label "Still Image"@en ;
+    skos:definition "DCMI class published under the label Still Image. The recommendation places it under Image. It belongs to DCMI Type Vocabulary."@en ;
+    dcmi:termUri "http://purl.org/dc/dcmitype/StillImage" ;
+    dcmi:inNamespace dcmi:ns_dcmitype ;
+    cov:clauseNumber "StillImage" ;
+    dcmi:narrowsClass dcmi:Image ;
+    dcmi:memberOfScheme dcmi:DCMIType .
+
+dcmi:Text a dcmi:ClassTerm ;
+    rdfs:label "Text"@en ;
+    skos:definition "DCMI class published under the label Text. It belongs to DCMI Type Vocabulary."@en ;
+    dcmi:termUri "http://purl.org/dc/dcmitype/Text" ;
+    dcmi:inNamespace dcmi:ns_dcmitype ;
+    cov:clauseNumber "Text" ;
+    dcmi:memberOfScheme dcmi:DCMIType .
+
+dcmi:domainIncludes a dcmi:PropertyTerm ;
+    rdfs:label "Domain Includes"@en ;
+    skos:definition "DCMI property published under the label Domain Includes."@en ;
+    dcmi:termUri "http://purl.org/dc/dcam/domainIncludes" ;
+    dcmi:inNamespace dcmi:ns_dcam ;
+    cov:clauseNumber "domainIncludes" .
+
+dcmi:memberOf a dcmi:PropertyTerm ;
+    rdfs:label "Member Of"@en ;
+    skos:definition "DCMI property published under the label Member Of."@en ;
+    dcmi:termUri "http://purl.org/dc/dcam/memberOf" ;
+    dcmi:inNamespace dcmi:ns_dcam ;
+    cov:clauseNumber "memberOf" ;
+    dcmi:hasRangeTerm dcmi:VocabularyEncodingScheme ;
+    dcmi:seeAlsoUri "https://www.dublincore.org/specifications/dublin-core/abstract-model/2007-06-04/" .
+
+dcmi:rangeIncludes a dcmi:PropertyTerm ;
+    rdfs:label "Range Includes"@en ;
+    skos:definition "DCMI property published under the label Range Includes."@en ;
+    dcmi:termUri "http://purl.org/dc/dcam/rangeIncludes" ;
+    dcmi:inNamespace dcmi:ns_dcam ;
+    cov:clauseNumber "rangeIncludes" .
+
+dcmi:VocabularyEncodingScheme a dcmi:ClassTerm ;
+    rdfs:label "Vocabulary Encoding Scheme"@en ;
+    skos:definition "DCMI class published under the label Vocabulary Encoding Scheme."@en ;
+    dcmi:termUri "http://purl.org/dc/dcam/VocabularyEncodingScheme" ;
+    dcmi:inNamespace dcmi:ns_dcam ;
+    cov:clauseNumber "VocabularyEncodingScheme" ;
+    dcmi:seeAlsoUri "https://www.dublincore.org/specifications/dublin-core/abstract-model/2007-06-04/" .

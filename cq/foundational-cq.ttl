@@ -1,0 +1,147 @@
+@prefix dcmi: <https://hiltonroscoe.com/ns/gufo/dcmi#> .
+@prefix cq: <https://hiltonroscoe.com/ns/gufo/cq#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#foundational-cq> a owl:Ontology ;
+    dc:title "gUFO-DCMI Metadata Terms competency questions"@en ;
+    rdfs:comment "Positive questions are entailments. A negative is an inconsistency probe or an asserted disjointness. An expected count of 0 is not used."@en .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#cq-imports-gufo> a cq:Question ;
+    cq:id "imports-gufo" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX owl: <http://www.w3.org/2002/07/owl#>
+        ASK { <https://hiltonroscoe.com/ns/gufo/dcmi#> owl:imports <http://purl.org/nemo/gufo#> }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#cq-imports-markup> a cq:Question ;
+    cq:id "imports-markup" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX owl: <http://www.w3.org/2002/07/owl#>
+        ASK { <https://hiltonroscoe.com/ns/gufo/dcmi#> owl:imports <https://hiltonroscoe.com/ns/gufo/markup#> }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#cq-imports-uri> a cq:Question ;
+    cq:id "imports-uri" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX owl: <http://www.w3.org/2002/07/owl#>
+        ASK { <https://hiltonroscoe.com/ns/gufo/dcmi#> owl:imports <https://hiltonroscoe.com/ns/gufo/uri#> }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#cq-imports-langtag> a cq:Question ;
+    cq:id "imports-language-tags" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX owl: <http://www.w3.org/2002/07/owl#>
+        ASK { <https://hiltonroscoe.com/ns/gufo/dcmi#> owl:imports <https://hiltonroscoe.com/ns/gufo/bcp47#grammar> }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#cq-publication> a cq:Question ;
+    cq:id "publication-defines-vocabulary" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX dcmi: <https://hiltonroscoe.com/ns/gufo/dcmi#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { dcmi:DcmiMetadataTerms2020 a markup:NormativePublication ; markup:defines dcmi:DublinCoreTerms }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#cq-creator-property> a cq:Question ;
+    cq:id "creator-is-property" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX dcmi: <https://hiltonroscoe.com/ns/gufo/dcmi#>
+        ASK { dcmi:creator a dcmi:PropertyTerm }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#cq-uri-value> a cq:Question ;
+    cq:id "uri-scheme-uses-uri-class" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX dcmi: <https://hiltonroscoe.com/ns/gufo/dcmi#>
+        ASK { dcmi:URI dcmi:valueClass <https://hiltonroscoe.com/ns/gufo/uri#URI> }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#cq-lang-value> a cq:Question ;
+    cq:id "rfc5646-uses-language-tag" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX dcmi: <https://hiltonroscoe.com/ns/gufo/dcmi#>
+        ASK { dcmi:RFC5646 dcmi:valueClass <https://hiltonroscoe.com/ns/gufo/bcp47#LanguageTag> }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#cq-still-image> a cq:Question ;
+    cq:id "still-image-narrows-image" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX dcmi: <https://hiltonroscoe.com/ns/gufo/dcmi#>
+        ASK { dcmi:StillImage dcmi:narrowsClass dcmi:Image }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#cq-dates-differ> a cq:Question ;
+    cq:id "element-date-and-terms-date" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX dcmi: <https://hiltonroscoe.com/ns/gufo/dcmi#>
+        ASK {
+          dcmi:date a dcmi:LiteralRangedProperty ; dcmi:narrowsProperty dcmi:elements11-date .
+          dcmi:elements11-date a dcmi:ElementProperty
+        }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#cq-disjoint-kinds> a cq:Question ;
+    cq:id "property-disjoint-class" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left dcmi:PropertyTerm ;
+    cq:right dcmi:ClassTerm .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#cq-disjoint-ranges> a cq:Question ;
+    cq:id "element-disjoint-literal-range" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left dcmi:ElementProperty ;
+    cq:right dcmi:LiteralRangedProperty .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#cq-not-w3c> a cq:Question ;
+    cq:id "not-a-w3c-recommendation" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix dcmi: <https://hiltonroscoe.com/ns/gufo/dcmi#> .
+        @prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+        dcmi:DcmiMetadataTerms2020 a markup:Recommendation .
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#cq-dates-same> a cq:Question ;
+    cq:id "dates-are-not-the-same-term" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix dcmi: <https://hiltonroscoe.com/ns/gufo/dcmi#> .
+        @prefix owl: <http://www.w3.org/2002/07/owl#> .
+        dcmi:date owl:sameAs dcmi:elements11-date .
+        """ .

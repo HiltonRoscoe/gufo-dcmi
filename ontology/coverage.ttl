@@ -1,0 +1,715 @@
+@prefix dcmi: <https://hiltonroscoe.com/ns/gufo/dcmi#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#coverage> a owl:Ontology ;
+    dc:title "gUFO-DCMI Metadata Terms clause coverage"@en ;
+    rdfs:comment "One registry entry per manifest leaf. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology."@en .
+
+dcmi:Coverage-main-content a cov:ClauseCoverage ;
+    cov:clauseNumber "main-content" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:DcmiMetadataTerms2020 .
+
+dcmi:Coverage-table-of-contents a cov:ClauseCoverage ;
+    cov:clauseNumber "table-of-contents" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The table of contents lists the recommendation's section headings so a reader can jump to them. It names no term, states no subclass or subproperty, and states no constraint."@en .
+
+dcmi:Coverage-index-properties-terms a cov:ClauseCoverage ;
+    cov:clauseNumber "index-properties-terms" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:PropertyTerm .
+
+dcmi:Coverage-index-properties-elements a cov:ClauseCoverage ;
+    cov:clauseNumber "index-properties-elements" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:PropertyTerm .
+
+dcmi:Coverage-index-ves a cov:ClauseCoverage ;
+    cov:clauseNumber "index-ves" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:VocabularyScheme .
+
+dcmi:Coverage-index-datatypes a cov:ClauseCoverage ;
+    cov:clauseNumber "index-datatypes" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:SyntaxEncodingScheme .
+
+dcmi:Coverage-index-classes a cov:ClauseCoverage ;
+    cov:clauseNumber "index-classes" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:ClassTerm .
+
+dcmi:Coverage-index-dcmitype a cov:ClauseCoverage ;
+    cov:clauseNumber "index-dcmitype" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:ClassTerm .
+
+dcmi:Coverage-index-dcam a cov:ClauseCoverage ;
+    cov:clauseNumber "index-dcam" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:Term .
+
+dcmi:Coverage-section-1 a cov:ClauseCoverage ;
+    cov:clauseNumber "section-1" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:DublinCoreTerms .
+
+dcmi:Coverage-section-references a cov:ClauseCoverage ;
+    cov:clauseNumber "section-references" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:iso15836-1 .
+
+dcmi:Coverage-abstract a cov:ClauseCoverage ;
+    cov:clauseNumber "abstract" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:abstract .
+
+dcmi:Coverage-accessRights a cov:ClauseCoverage ;
+    cov:clauseNumber "accessRights" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:accessRights .
+
+dcmi:Coverage-accrualMethod a cov:ClauseCoverage ;
+    cov:clauseNumber "accrualMethod" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:accrualMethod .
+
+dcmi:Coverage-accrualPeriodicity a cov:ClauseCoverage ;
+    cov:clauseNumber "accrualPeriodicity" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:accrualPeriodicity .
+
+dcmi:Coverage-accrualPolicy a cov:ClauseCoverage ;
+    cov:clauseNumber "accrualPolicy" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:accrualPolicy .
+
+dcmi:Coverage-alternative a cov:ClauseCoverage ;
+    cov:clauseNumber "alternative" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:alternative .
+
+dcmi:Coverage-audience a cov:ClauseCoverage ;
+    cov:clauseNumber "audience" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:audience .
+
+dcmi:Coverage-available a cov:ClauseCoverage ;
+    cov:clauseNumber "available" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:available .
+
+dcmi:Coverage-bibliographicCitation a cov:ClauseCoverage ;
+    cov:clauseNumber "bibliographicCitation" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:bibliographicCitation .
+
+dcmi:Coverage-conformsTo a cov:ClauseCoverage ;
+    cov:clauseNumber "conformsTo" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:conformsTo .
+
+dcmi:Coverage-contributor a cov:ClauseCoverage ;
+    cov:clauseNumber "contributor" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:contributor .
+
+dcmi:Coverage-coverage a cov:ClauseCoverage ;
+    cov:clauseNumber "coverage" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:coverage .
+
+dcmi:Coverage-created a cov:ClauseCoverage ;
+    cov:clauseNumber "created" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:created .
+
+dcmi:Coverage-creator a cov:ClauseCoverage ;
+    cov:clauseNumber "creator" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:creator .
+
+dcmi:Coverage-date a cov:ClauseCoverage ;
+    cov:clauseNumber "date" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:date .
+
+dcmi:Coverage-dateAccepted a cov:ClauseCoverage ;
+    cov:clauseNumber "dateAccepted" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:dateAccepted .
+
+dcmi:Coverage-dateCopyrighted a cov:ClauseCoverage ;
+    cov:clauseNumber "dateCopyrighted" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:dateCopyrighted .
+
+dcmi:Coverage-dateSubmitted a cov:ClauseCoverage ;
+    cov:clauseNumber "dateSubmitted" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:dateSubmitted .
+
+dcmi:Coverage-description a cov:ClauseCoverage ;
+    cov:clauseNumber "description" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:description .
+
+dcmi:Coverage-educationLevel a cov:ClauseCoverage ;
+    cov:clauseNumber "educationLevel" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:educationLevel .
+
+dcmi:Coverage-extent a cov:ClauseCoverage ;
+    cov:clauseNumber "extent" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:extent .
+
+dcmi:Coverage-format a cov:ClauseCoverage ;
+    cov:clauseNumber "format" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:format .
+
+dcmi:Coverage-hasFormat a cov:ClauseCoverage ;
+    cov:clauseNumber "hasFormat" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:hasFormat .
+
+dcmi:Coverage-hasPart a cov:ClauseCoverage ;
+    cov:clauseNumber "hasPart" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:hasPart .
+
+dcmi:Coverage-hasVersion a cov:ClauseCoverage ;
+    cov:clauseNumber "hasVersion" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:hasVersion .
+
+dcmi:Coverage-identifier a cov:ClauseCoverage ;
+    cov:clauseNumber "identifier" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:identifier .
+
+dcmi:Coverage-instructionalMethod a cov:ClauseCoverage ;
+    cov:clauseNumber "instructionalMethod" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:instructionalMethod .
+
+dcmi:Coverage-isFormatOf a cov:ClauseCoverage ;
+    cov:clauseNumber "isFormatOf" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:isFormatOf .
+
+dcmi:Coverage-isPartOf a cov:ClauseCoverage ;
+    cov:clauseNumber "isPartOf" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:isPartOf .
+
+dcmi:Coverage-isReferencedBy a cov:ClauseCoverage ;
+    cov:clauseNumber "isReferencedBy" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:isReferencedBy .
+
+dcmi:Coverage-isReplacedBy a cov:ClauseCoverage ;
+    cov:clauseNumber "isReplacedBy" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:isReplacedBy .
+
+dcmi:Coverage-isRequiredBy a cov:ClauseCoverage ;
+    cov:clauseNumber "isRequiredBy" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:isRequiredBy .
+
+dcmi:Coverage-issued a cov:ClauseCoverage ;
+    cov:clauseNumber "issued" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:issued .
+
+dcmi:Coverage-isVersionOf a cov:ClauseCoverage ;
+    cov:clauseNumber "isVersionOf" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:isVersionOf .
+
+dcmi:Coverage-language a cov:ClauseCoverage ;
+    cov:clauseNumber "language" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:language .
+
+dcmi:Coverage-license a cov:ClauseCoverage ;
+    cov:clauseNumber "license" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:license .
+
+dcmi:Coverage-mediator a cov:ClauseCoverage ;
+    cov:clauseNumber "mediator" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:mediator .
+
+dcmi:Coverage-medium a cov:ClauseCoverage ;
+    cov:clauseNumber "medium" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:medium .
+
+dcmi:Coverage-modified a cov:ClauseCoverage ;
+    cov:clauseNumber "modified" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:modified .
+
+dcmi:Coverage-provenance a cov:ClauseCoverage ;
+    cov:clauseNumber "provenance" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:provenance .
+
+dcmi:Coverage-publisher a cov:ClauseCoverage ;
+    cov:clauseNumber "publisher" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:publisher .
+
+dcmi:Coverage-references a cov:ClauseCoverage ;
+    cov:clauseNumber "references" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:references .
+
+dcmi:Coverage-relation a cov:ClauseCoverage ;
+    cov:clauseNumber "relation" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:relation .
+
+dcmi:Coverage-replaces a cov:ClauseCoverage ;
+    cov:clauseNumber "replaces" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:replaces .
+
+dcmi:Coverage-requires a cov:ClauseCoverage ;
+    cov:clauseNumber "requires" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:requires .
+
+dcmi:Coverage-rights a cov:ClauseCoverage ;
+    cov:clauseNumber "rights" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:rights .
+
+dcmi:Coverage-rightsHolder a cov:ClauseCoverage ;
+    cov:clauseNumber "rightsHolder" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:rightsHolder .
+
+dcmi:Coverage-source a cov:ClauseCoverage ;
+    cov:clauseNumber "source" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:source .
+
+dcmi:Coverage-spatial a cov:ClauseCoverage ;
+    cov:clauseNumber "spatial" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:spatial .
+
+dcmi:Coverage-subject a cov:ClauseCoverage ;
+    cov:clauseNumber "subject" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:subject .
+
+dcmi:Coverage-tableOfContents a cov:ClauseCoverage ;
+    cov:clauseNumber "tableOfContents" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:tableOfContents .
+
+dcmi:Coverage-temporal a cov:ClauseCoverage ;
+    cov:clauseNumber "temporal" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:temporal .
+
+dcmi:Coverage-title a cov:ClauseCoverage ;
+    cov:clauseNumber "title" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:title .
+
+dcmi:Coverage-type a cov:ClauseCoverage ;
+    cov:clauseNumber "type" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:type .
+
+dcmi:Coverage-valid a cov:ClauseCoverage ;
+    cov:clauseNumber "valid" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:valid .
+
+dcmi:Coverage-elements11-contributor a cov:ClauseCoverage ;
+    cov:clauseNumber "elements11-contributor" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:elements11-contributor .
+
+dcmi:Coverage-elements11-coverage a cov:ClauseCoverage ;
+    cov:clauseNumber "elements11-coverage" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:elements11-coverage .
+
+dcmi:Coverage-elements11-creator a cov:ClauseCoverage ;
+    cov:clauseNumber "elements11-creator" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:elements11-creator .
+
+dcmi:Coverage-elements11-date a cov:ClauseCoverage ;
+    cov:clauseNumber "elements11-date" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:elements11-date .
+
+dcmi:Coverage-elements11-description a cov:ClauseCoverage ;
+    cov:clauseNumber "elements11-description" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:elements11-description .
+
+dcmi:Coverage-elements11-format a cov:ClauseCoverage ;
+    cov:clauseNumber "elements11-format" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:elements11-format .
+
+dcmi:Coverage-elements11-identifier a cov:ClauseCoverage ;
+    cov:clauseNumber "elements11-identifier" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:elements11-identifier .
+
+dcmi:Coverage-elements11-language a cov:ClauseCoverage ;
+    cov:clauseNumber "elements11-language" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:elements11-language .
+
+dcmi:Coverage-elements11-publisher a cov:ClauseCoverage ;
+    cov:clauseNumber "elements11-publisher" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:elements11-publisher .
+
+dcmi:Coverage-elements11-relation a cov:ClauseCoverage ;
+    cov:clauseNumber "elements11-relation" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:elements11-relation .
+
+dcmi:Coverage-elements11-rights a cov:ClauseCoverage ;
+    cov:clauseNumber "elements11-rights" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:elements11-rights .
+
+dcmi:Coverage-elements11-source a cov:ClauseCoverage ;
+    cov:clauseNumber "elements11-source" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:elements11-source .
+
+dcmi:Coverage-elements11-subject a cov:ClauseCoverage ;
+    cov:clauseNumber "elements11-subject" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:elements11-subject .
+
+dcmi:Coverage-elements11-title a cov:ClauseCoverage ;
+    cov:clauseNumber "elements11-title" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:elements11-title .
+
+dcmi:Coverage-elements11-type a cov:ClauseCoverage ;
+    cov:clauseNumber "elements11-type" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:elements11-type .
+
+dcmi:Coverage-DCMIType a cov:ClauseCoverage ;
+    cov:clauseNumber "DCMIType" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:DCMIType .
+
+dcmi:Coverage-DDC a cov:ClauseCoverage ;
+    cov:clauseNumber "DDC" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:DDC .
+
+dcmi:Coverage-IMT a cov:ClauseCoverage ;
+    cov:clauseNumber "IMT" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:IMT .
+
+dcmi:Coverage-LCC a cov:ClauseCoverage ;
+    cov:clauseNumber "LCC" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:LCC .
+
+dcmi:Coverage-LCSH a cov:ClauseCoverage ;
+    cov:clauseNumber "LCSH" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:LCSH .
+
+dcmi:Coverage-MESH a cov:ClauseCoverage ;
+    cov:clauseNumber "MESH" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:MESH .
+
+dcmi:Coverage-NLM a cov:ClauseCoverage ;
+    cov:clauseNumber "NLM" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:NLM .
+
+dcmi:Coverage-TGN a cov:ClauseCoverage ;
+    cov:clauseNumber "TGN" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:TGN .
+
+dcmi:Coverage-UDC a cov:ClauseCoverage ;
+    cov:clauseNumber "UDC" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:UDC .
+
+dcmi:Coverage-Box a cov:ClauseCoverage ;
+    cov:clauseNumber "Box" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:Box .
+
+dcmi:Coverage-ISO3166 a cov:ClauseCoverage ;
+    cov:clauseNumber "ISO3166" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:ISO3166 .
+
+dcmi:Coverage-ISO639-2 a cov:ClauseCoverage ;
+    cov:clauseNumber "ISO639-2" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:ISO639-2 .
+
+dcmi:Coverage-ISO639-3 a cov:ClauseCoverage ;
+    cov:clauseNumber "ISO639-3" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:ISO639-3 .
+
+dcmi:Coverage-Period a cov:ClauseCoverage ;
+    cov:clauseNumber "Period" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:Period .
+
+dcmi:Coverage-Point a cov:ClauseCoverage ;
+    cov:clauseNumber "Point" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:Point .
+
+dcmi:Coverage-RFC1766 a cov:ClauseCoverage ;
+    cov:clauseNumber "RFC1766" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:RFC1766 .
+
+dcmi:Coverage-RFC3066 a cov:ClauseCoverage ;
+    cov:clauseNumber "RFC3066" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:RFC3066 .
+
+dcmi:Coverage-RFC4646 a cov:ClauseCoverage ;
+    cov:clauseNumber "RFC4646" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:RFC4646 .
+
+dcmi:Coverage-RFC5646 a cov:ClauseCoverage ;
+    cov:clauseNumber "RFC5646" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:RFC5646 .
+
+dcmi:Coverage-URI a cov:ClauseCoverage ;
+    cov:clauseNumber "URI" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:URI .
+
+dcmi:Coverage-W3CDTF a cov:ClauseCoverage ;
+    cov:clauseNumber "W3CDTF" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:W3CDTF .
+
+dcmi:Coverage-Agent a cov:ClauseCoverage ;
+    cov:clauseNumber "Agent" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:Agent .
+
+dcmi:Coverage-AgentClass a cov:ClauseCoverage ;
+    cov:clauseNumber "AgentClass" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:AgentClass .
+
+dcmi:Coverage-BibliographicResource a cov:ClauseCoverage ;
+    cov:clauseNumber "BibliographicResource" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:BibliographicResource .
+
+dcmi:Coverage-FileFormat a cov:ClauseCoverage ;
+    cov:clauseNumber "FileFormat" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:FileFormat .
+
+dcmi:Coverage-Frequency a cov:ClauseCoverage ;
+    cov:clauseNumber "Frequency" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:Frequency .
+
+dcmi:Coverage-Jurisdiction a cov:ClauseCoverage ;
+    cov:clauseNumber "Jurisdiction" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:Jurisdiction .
+
+dcmi:Coverage-LicenseDocument a cov:ClauseCoverage ;
+    cov:clauseNumber "LicenseDocument" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:LicenseDocument .
+
+dcmi:Coverage-LinguisticSystem a cov:ClauseCoverage ;
+    cov:clauseNumber "LinguisticSystem" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:LinguisticSystem .
+
+dcmi:Coverage-Location a cov:ClauseCoverage ;
+    cov:clauseNumber "Location" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:Location .
+
+dcmi:Coverage-LocationPeriodOrJurisdiction a cov:ClauseCoverage ;
+    cov:clauseNumber "LocationPeriodOrJurisdiction" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:LocationPeriodOrJurisdiction .
+
+dcmi:Coverage-MediaType a cov:ClauseCoverage ;
+    cov:clauseNumber "MediaType" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:MediaType .
+
+dcmi:Coverage-MediaTypeOrExtent a cov:ClauseCoverage ;
+    cov:clauseNumber "MediaTypeOrExtent" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:MediaTypeOrExtent .
+
+dcmi:Coverage-MethodOfAccrual a cov:ClauseCoverage ;
+    cov:clauseNumber "MethodOfAccrual" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:MethodOfAccrual .
+
+dcmi:Coverage-MethodOfInstruction a cov:ClauseCoverage ;
+    cov:clauseNumber "MethodOfInstruction" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:MethodOfInstruction .
+
+dcmi:Coverage-PeriodOfTime a cov:ClauseCoverage ;
+    cov:clauseNumber "PeriodOfTime" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:PeriodOfTime .
+
+dcmi:Coverage-PhysicalMedium a cov:ClauseCoverage ;
+    cov:clauseNumber "PhysicalMedium" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:PhysicalMedium .
+
+dcmi:Coverage-PhysicalResource a cov:ClauseCoverage ;
+    cov:clauseNumber "PhysicalResource" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:PhysicalResource .
+
+dcmi:Coverage-Policy a cov:ClauseCoverage ;
+    cov:clauseNumber "Policy" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:Policy .
+
+dcmi:Coverage-ProvenanceStatement a cov:ClauseCoverage ;
+    cov:clauseNumber "ProvenanceStatement" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:ProvenanceStatement .
+
+dcmi:Coverage-RightsStatement a cov:ClauseCoverage ;
+    cov:clauseNumber "RightsStatement" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:RightsStatement .
+
+dcmi:Coverage-SizeOrDuration a cov:ClauseCoverage ;
+    cov:clauseNumber "SizeOrDuration" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:SizeOrDuration .
+
+dcmi:Coverage-Standard a cov:ClauseCoverage ;
+    cov:clauseNumber "Standard" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:Standard .
+
+dcmi:Coverage-Collection a cov:ClauseCoverage ;
+    cov:clauseNumber "Collection" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:Collection .
+
+dcmi:Coverage-Dataset a cov:ClauseCoverage ;
+    cov:clauseNumber "Dataset" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:Dataset .
+
+dcmi:Coverage-Event a cov:ClauseCoverage ;
+    cov:clauseNumber "Event" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:Event .
+
+dcmi:Coverage-Image a cov:ClauseCoverage ;
+    cov:clauseNumber "Image" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:Image .
+
+dcmi:Coverage-InteractiveResource a cov:ClauseCoverage ;
+    cov:clauseNumber "InteractiveResource" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:InteractiveResource .
+
+dcmi:Coverage-MovingImage a cov:ClauseCoverage ;
+    cov:clauseNumber "MovingImage" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:MovingImage .
+
+dcmi:Coverage-PhysicalObject a cov:ClauseCoverage ;
+    cov:clauseNumber "PhysicalObject" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:PhysicalObject .
+
+dcmi:Coverage-Service a cov:ClauseCoverage ;
+    cov:clauseNumber "Service" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:Service .
+
+dcmi:Coverage-Software a cov:ClauseCoverage ;
+    cov:clauseNumber "Software" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:Software .
+
+dcmi:Coverage-Sound a cov:ClauseCoverage ;
+    cov:clauseNumber "Sound" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:Sound .
+
+dcmi:Coverage-StillImage a cov:ClauseCoverage ;
+    cov:clauseNumber "StillImage" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:StillImage .
+
+dcmi:Coverage-Text a cov:ClauseCoverage ;
+    cov:clauseNumber "Text" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:Text .
+
+dcmi:Coverage-domainIncludes a cov:ClauseCoverage ;
+    cov:clauseNumber "domainIncludes" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:domainIncludes .
+
+dcmi:Coverage-memberOf a cov:ClauseCoverage ;
+    cov:clauseNumber "memberOf" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:memberOf .
+
+dcmi:Coverage-rangeIncludes a cov:ClauseCoverage ;
+    cov:clauseNumber "rangeIncludes" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:rangeIncludes .
+
+dcmi:Coverage-VocabularyEncodingScheme a cov:ClauseCoverage ;
+    cov:clauseNumber "VocabularyEncodingScheme" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:VocabularyEncodingScheme .
+
+dcmi:Coverage-section-9 a cov:ClauseCoverage ;
+    cov:clauseNumber "section-9" ;
+    cov:status "encoded" ;
+    cov:addressedBy dcmi:bib-accrual-method .
+
