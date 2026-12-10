@@ -1,0 +1,153 @@
+FILE references/dcmi-terms-2020-01-20.html
+SECTIONS
+main-content		DCMI Metadata Terms
+table-of-contents	main-content	Table of Contents
+index-of-terms	main-content	Index of Terms
+index-properties-terms	index-of-terms	Properties in  /terms/  namespace
+index-properties-elements	index-of-terms	Properties in  /elements/1.1/  namespace
+index-ves	index-of-terms	Vocabulary Encoding Schemes
+index-datatypes	index-of-terms	Syntax Encoding Schemes
+index-classes	index-of-terms	Classes
+index-dcmitype	index-of-terms	DCMI Type Vocabulary
+index-dcam	index-of-terms	Terms for vocabulary description
+section-1	main-content	       Section 1: Introduction and Definitions     
+section-references	section-1	References
+section-2	main-content	       Section 2: Properties in the  /terms/  namespace     
+abstract	section-2	         abstract       
+accessRights	section-2	         accessRights       
+accrualMethod	section-2	         accrualMethod       
+accrualPeriodicity	section-2	         accrualPeriodicity       
+accrualPolicy	section-2	         accrualPolicy       
+alternative	section-2	         alternative       
+audience	section-2	         audience       
+available	section-2	         available       
+bibliographicCitation	section-2	         bibliographicCitation       
+conformsTo	section-2	         conformsTo       
+contributor	section-2	         contributor       
+coverage	section-2	         coverage       
+created	section-2	         created       
+creator	section-2	         creator       
+date	section-2	         date       
+dateAccepted	section-2	         dateAccepted       
+dateCopyrighted	section-2	         dateCopyrighted       
+dateSubmitted	section-2	         dateSubmitted       
+description	section-2	         description       
+educationLevel	section-2	         educationLevel       
+extent	section-2	         extent       
+format	section-2	         format       
+hasFormat	section-2	         hasFormat       
+hasPart	section-2	         hasPart       
+hasVersion	section-2	         hasVersion       
+identifier	section-2	         identifier       
+instructionalMethod	section-2	         instructionalMethod       
+isFormatOf	section-2	         isFormatOf       
+isPartOf	section-2	         isPartOf       
+isReferencedBy	section-2	         isReferencedBy       
+isReplacedBy	section-2	         isReplacedBy       
+isRequiredBy	section-2	         isRequiredBy       
+issued	section-2	         issued       
+isVersionOf	section-2	         isVersionOf       
+language	section-2	         language       
+license	section-2	         license       
+mediator	section-2	         mediator       
+medium	section-2	         medium       
+modified	section-2	         modified       
+provenance	section-2	         provenance       
+publisher	section-2	         publisher       
+references	section-2	         references       
+relation	section-2	         relation       
+replaces	section-2	         replaces       
+requires	section-2	         requires       
+rights	section-2	         rights       
+rightsHolder	section-2	         rightsHolder       
+source	section-2	         source       
+spatial	section-2	         spatial       
+subject	section-2	         subject       
+tableOfContents	section-2	         tableOfContents       
+temporal	section-2	         temporal       
+title	section-2	         title       
+type	section-2	         type       
+valid	section-2	         valid       
+section-3	main-content	       Section 3: Properties in the  /elements/1.1/  namespace     
+elements11-contributor	section-3	         contributor       
+elements11-coverage	section-3	         coverage       
+elements11-creator	section-3	         creator       
+elements11-date	section-3	         date       
+elements11-description	section-3	         description       
+elements11-format	section-3	         format       
+elements11-identifier	section-3	         identifier       
+elements11-language	section-3	         language       
+elements11-publisher	section-3	         publisher       
+elements11-relation	section-3	         relation       
+elements11-rights	section-3	         rights       
+elements11-source	section-3	         source       
+elements11-subject	section-3	         subject       
+elements11-title	section-3	         title       
+elements11-type	section-3	         type       
+section-4	main-content	       Section 4: Vocabulary Encoding Schemes     
+DCMIType	section-4	         DCMIType       
+DDC	section-4	         DDC       
+IMT	section-4	         IMT       
+LCC	section-4	         LCC       
+LCSH	section-4	         LCSH       
+MESH	section-4	         MESH       
+NLM	section-4	         NLM       
+TGN	section-4	         TGN       
+UDC	section-4	         UDC       
+section-5	main-content	       Section 5: Syntax Encoding Schemes     
+Box	section-5	         Box       
+ISO3166	section-5	         ISO3166       
+ISO639-2	section-5	         ISO639-2       
+ISO639-3	section-5	         ISO639-3       
+Period	section-5	         Period       
+Point	section-5	         Point       
+RFC1766	section-5	         RFC1766       
+RFC3066	section-5	         RFC3066       
+RFC4646	section-5	         RFC4646       
+RFC5646	section-5	         RFC5646       
+URI	section-5	         URI       
+W3CDTF	section-5	         W3CDTF       
+section-6	main-content	       Section 6: Classes     
+Agent	section-6	         Agent       
+AgentClass	section-6	         AgentClass       
+BibliographicResource	section-6	         BibliographicResource       
+FileFormat	section-6	         FileFormat       
+Frequency	section-6	         Frequency       
+Jurisdiction	section-6	         Jurisdiction       
+LicenseDocument	section-6	         LicenseDocument       
+LinguisticSystem	section-6	         LinguisticSystem       
+Location	section-6	         Location       
+LocationPeriodOrJurisdiction	section-6	         LocationPeriodOrJurisdiction       
+MediaType	section-6	         MediaType       
+MediaTypeOrExtent	section-6	         MediaTypeOrExtent       
+MethodOfAccrual	section-6	         MethodOfAccrual       
+MethodOfInstruction	section-6	         MethodOfInstruction       
+PeriodOfTime	section-6	         PeriodOfTime       
+PhysicalMedium	section-6	         PhysicalMedium       
+PhysicalResource	section-6	         PhysicalResource       
+Policy	section-6	         Policy       
+ProvenanceStatement	section-6	         ProvenanceStatement       
+RightsStatement	section-6	         RightsStatement       
+SizeOrDuration	section-6	         SizeOrDuration       
+Standard	section-6	         Standard       
+section-7	main-content	       Section 7: DCMI Type Vocabulary     
+Collection	section-7	         Collection       
+Dataset	section-7	         Dataset       
+Event	section-7	         Event       
+Image	section-7	         Image       
+InteractiveResource	section-7	         InteractiveResource       
+MovingImage	section-7	         MovingImage       
+PhysicalObject	section-7	         PhysicalObject       
+Service	section-7	         Service       
+Software	section-7	         Software       
+Sound	section-7	         Sound       
+StillImage	section-7	         StillImage       
+Text	section-7	         Text       
+section-8	main-content	       Section 8: Terms for vocabulary description     
+domainIncludes	section-8	         domainIncludes       
+memberOf	section-8	         memberOf       
+rangeIncludes	section-8	         rangeIncludes       
+VocabularyEncodingScheme	section-8	         VocabularyEncodingScheme       
+section-9	main-content	       Section 9: Bibliography     
+PRODUCTIONS
+PROVISIONS

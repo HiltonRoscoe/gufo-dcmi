@@ -1,0 +1,1351 @@
+@prefix dcmi: <https://hiltonroscoe.com/ns/gufo/dcmi#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#clauses> a owl:Ontology ;
+    dc:title "gUFO-DCMI Metadata Terms clause manifest"@en ;
+    rdfs:comment "Leaf-clause enumeration for the pinned 2020-01-20 recommendation. Numbers are the extractor section ids. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology."@en .
+
+dcmi:Clause-main-content a cov:Clause ;
+    cov:clauseNumber "main-content" ;
+    cov:clauseTitle "DCMI Metadata Terms"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    rdfs:label "DCMI Metadata Terms"@en .
+
+dcmi:Clause-table-of-contents a cov:Clause ;
+    cov:clauseNumber "table-of-contents" ;
+    cov:clauseTitle "Table of Contents"@en ;
+    cov:isLeaf true ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:parentClause dcmi:Clause-main-content ;
+    rdfs:label "Table of Contents"@en .
+
+dcmi:Clause-index-of-terms a cov:Clause ;
+    cov:clauseNumber "index-of-terms" ;
+    cov:clauseTitle "Index of Terms"@en ;
+    cov:isLeaf false ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:parentClause dcmi:Clause-main-content ;
+    rdfs:label "Index of Terms"@en .
+
+dcmi:Clause-index-properties-terms a cov:Clause ;
+    cov:clauseNumber "index-properties-terms" ;
+    cov:clauseTitle "Properties in /terms/ namespace"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:parentClause dcmi:Clause-index-of-terms ;
+    rdfs:label "Properties in /terms/ namespace"@en .
+
+dcmi:Clause-index-properties-elements a cov:Clause ;
+    cov:clauseNumber "index-properties-elements" ;
+    cov:clauseTitle "Properties in /elements/1.1/ namespace"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:parentClause dcmi:Clause-index-of-terms ;
+    rdfs:label "Properties in /elements/1.1/ namespace"@en .
+
+dcmi:Clause-index-ves a cov:Clause ;
+    cov:clauseNumber "index-ves" ;
+    cov:clauseTitle "Vocabulary Encoding Schemes"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:parentClause dcmi:Clause-index-of-terms ;
+    rdfs:label "Vocabulary Encoding Schemes"@en .
+
+dcmi:Clause-index-datatypes a cov:Clause ;
+    cov:clauseNumber "index-datatypes" ;
+    cov:clauseTitle "Syntax Encoding Schemes"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:parentClause dcmi:Clause-index-of-terms ;
+    rdfs:label "Syntax Encoding Schemes"@en .
+
+dcmi:Clause-index-classes a cov:Clause ;
+    cov:clauseNumber "index-classes" ;
+    cov:clauseTitle "Classes"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:parentClause dcmi:Clause-index-of-terms ;
+    rdfs:label "Classes"@en .
+
+dcmi:Clause-index-dcmitype a cov:Clause ;
+    cov:clauseNumber "index-dcmitype" ;
+    cov:clauseTitle "DCMI Type Vocabulary"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:parentClause dcmi:Clause-index-of-terms ;
+    rdfs:label "DCMI Type Vocabulary"@en .
+
+dcmi:Clause-index-dcam a cov:Clause ;
+    cov:clauseNumber "index-dcam" ;
+    cov:clauseTitle "Terms for vocabulary description"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:parentClause dcmi:Clause-index-of-terms ;
+    rdfs:label "Terms for vocabulary description"@en .
+
+dcmi:Clause-section-1 a cov:Clause ;
+    cov:clauseNumber "section-1" ;
+    cov:clauseTitle "Section 1: Introduction and Definitions"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:parentClause dcmi:Clause-main-content ;
+    rdfs:label "Section 1: Introduction and Definitions"@en .
+
+dcmi:Clause-section-references a cov:Clause ;
+    cov:clauseNumber "section-references" ;
+    cov:clauseTitle "References"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:parentClause dcmi:Clause-section-1 ;
+    rdfs:label "References"@en .
+
+dcmi:Clause-section-2 a cov:Clause ;
+    cov:clauseNumber "section-2" ;
+    cov:clauseTitle "Section 2: Properties in the /terms/ namespace"@en ;
+    cov:isLeaf false ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-main-content ;
+    rdfs:label "Section 2: Properties in the /terms/ namespace"@en .
+
+dcmi:Clause-abstract a cov:Clause ;
+    cov:clauseNumber "abstract" ;
+    cov:clauseTitle "abstract"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "abstract"@en .
+
+dcmi:Clause-accessRights a cov:Clause ;
+    cov:clauseNumber "accessRights" ;
+    cov:clauseTitle "accessRights"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "accessRights"@en .
+
+dcmi:Clause-accrualMethod a cov:Clause ;
+    cov:clauseNumber "accrualMethod" ;
+    cov:clauseTitle "accrualMethod"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "accrualMethod"@en .
+
+dcmi:Clause-accrualPeriodicity a cov:Clause ;
+    cov:clauseNumber "accrualPeriodicity" ;
+    cov:clauseTitle "accrualPeriodicity"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "accrualPeriodicity"@en .
+
+dcmi:Clause-accrualPolicy a cov:Clause ;
+    cov:clauseNumber "accrualPolicy" ;
+    cov:clauseTitle "accrualPolicy"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "accrualPolicy"@en .
+
+dcmi:Clause-alternative a cov:Clause ;
+    cov:clauseNumber "alternative" ;
+    cov:clauseTitle "alternative"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "alternative"@en .
+
+dcmi:Clause-audience a cov:Clause ;
+    cov:clauseNumber "audience" ;
+    cov:clauseTitle "audience"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "audience"@en .
+
+dcmi:Clause-available a cov:Clause ;
+    cov:clauseNumber "available" ;
+    cov:clauseTitle "available"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "available"@en .
+
+dcmi:Clause-bibliographicCitation a cov:Clause ;
+    cov:clauseNumber "bibliographicCitation" ;
+    cov:clauseTitle "bibliographicCitation"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "bibliographicCitation"@en .
+
+dcmi:Clause-conformsTo a cov:Clause ;
+    cov:clauseNumber "conformsTo" ;
+    cov:clauseTitle "conformsTo"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "conformsTo"@en .
+
+dcmi:Clause-contributor a cov:Clause ;
+    cov:clauseNumber "contributor" ;
+    cov:clauseTitle "contributor"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "contributor"@en .
+
+dcmi:Clause-coverage a cov:Clause ;
+    cov:clauseNumber "coverage" ;
+    cov:clauseTitle "coverage"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "coverage"@en .
+
+dcmi:Clause-created a cov:Clause ;
+    cov:clauseNumber "created" ;
+    cov:clauseTitle "created"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "created"@en .
+
+dcmi:Clause-creator a cov:Clause ;
+    cov:clauseNumber "creator" ;
+    cov:clauseTitle "creator"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "creator"@en .
+
+dcmi:Clause-date a cov:Clause ;
+    cov:clauseNumber "date" ;
+    cov:clauseTitle "date"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "date"@en .
+
+dcmi:Clause-dateAccepted a cov:Clause ;
+    cov:clauseNumber "dateAccepted" ;
+    cov:clauseTitle "dateAccepted"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "dateAccepted"@en .
+
+dcmi:Clause-dateCopyrighted a cov:Clause ;
+    cov:clauseNumber "dateCopyrighted" ;
+    cov:clauseTitle "dateCopyrighted"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "dateCopyrighted"@en .
+
+dcmi:Clause-dateSubmitted a cov:Clause ;
+    cov:clauseNumber "dateSubmitted" ;
+    cov:clauseTitle "dateSubmitted"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "dateSubmitted"@en .
+
+dcmi:Clause-description a cov:Clause ;
+    cov:clauseNumber "description" ;
+    cov:clauseTitle "description"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "description"@en .
+
+dcmi:Clause-educationLevel a cov:Clause ;
+    cov:clauseNumber "educationLevel" ;
+    cov:clauseTitle "educationLevel"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "educationLevel"@en .
+
+dcmi:Clause-extent a cov:Clause ;
+    cov:clauseNumber "extent" ;
+    cov:clauseTitle "extent"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "extent"@en .
+
+dcmi:Clause-format a cov:Clause ;
+    cov:clauseNumber "format" ;
+    cov:clauseTitle "format"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "format"@en .
+
+dcmi:Clause-hasFormat a cov:Clause ;
+    cov:clauseNumber "hasFormat" ;
+    cov:clauseTitle "hasFormat"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "hasFormat"@en .
+
+dcmi:Clause-hasPart a cov:Clause ;
+    cov:clauseNumber "hasPart" ;
+    cov:clauseTitle "hasPart"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "hasPart"@en .
+
+dcmi:Clause-hasVersion a cov:Clause ;
+    cov:clauseNumber "hasVersion" ;
+    cov:clauseTitle "hasVersion"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "hasVersion"@en .
+
+dcmi:Clause-identifier a cov:Clause ;
+    cov:clauseNumber "identifier" ;
+    cov:clauseTitle "identifier"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "identifier"@en .
+
+dcmi:Clause-instructionalMethod a cov:Clause ;
+    cov:clauseNumber "instructionalMethod" ;
+    cov:clauseTitle "instructionalMethod"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "instructionalMethod"@en .
+
+dcmi:Clause-isFormatOf a cov:Clause ;
+    cov:clauseNumber "isFormatOf" ;
+    cov:clauseTitle "isFormatOf"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "isFormatOf"@en .
+
+dcmi:Clause-isPartOf a cov:Clause ;
+    cov:clauseNumber "isPartOf" ;
+    cov:clauseTitle "isPartOf"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "isPartOf"@en .
+
+dcmi:Clause-isReferencedBy a cov:Clause ;
+    cov:clauseNumber "isReferencedBy" ;
+    cov:clauseTitle "isReferencedBy"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "isReferencedBy"@en .
+
+dcmi:Clause-isReplacedBy a cov:Clause ;
+    cov:clauseNumber "isReplacedBy" ;
+    cov:clauseTitle "isReplacedBy"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "isReplacedBy"@en .
+
+dcmi:Clause-isRequiredBy a cov:Clause ;
+    cov:clauseNumber "isRequiredBy" ;
+    cov:clauseTitle "isRequiredBy"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "isRequiredBy"@en .
+
+dcmi:Clause-issued a cov:Clause ;
+    cov:clauseNumber "issued" ;
+    cov:clauseTitle "issued"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "issued"@en .
+
+dcmi:Clause-isVersionOf a cov:Clause ;
+    cov:clauseNumber "isVersionOf" ;
+    cov:clauseTitle "isVersionOf"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "isVersionOf"@en .
+
+dcmi:Clause-language a cov:Clause ;
+    cov:clauseNumber "language" ;
+    cov:clauseTitle "language"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "language"@en .
+
+dcmi:Clause-license a cov:Clause ;
+    cov:clauseNumber "license" ;
+    cov:clauseTitle "license"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "license"@en .
+
+dcmi:Clause-mediator a cov:Clause ;
+    cov:clauseNumber "mediator" ;
+    cov:clauseTitle "mediator"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "mediator"@en .
+
+dcmi:Clause-medium a cov:Clause ;
+    cov:clauseNumber "medium" ;
+    cov:clauseTitle "medium"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "medium"@en .
+
+dcmi:Clause-modified a cov:Clause ;
+    cov:clauseNumber "modified" ;
+    cov:clauseTitle "modified"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "modified"@en .
+
+dcmi:Clause-provenance a cov:Clause ;
+    cov:clauseNumber "provenance" ;
+    cov:clauseTitle "provenance"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "provenance"@en .
+
+dcmi:Clause-publisher a cov:Clause ;
+    cov:clauseNumber "publisher" ;
+    cov:clauseTitle "publisher"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "publisher"@en .
+
+dcmi:Clause-references a cov:Clause ;
+    cov:clauseNumber "references" ;
+    cov:clauseTitle "references"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "references"@en .
+
+dcmi:Clause-relation a cov:Clause ;
+    cov:clauseNumber "relation" ;
+    cov:clauseTitle "relation"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "relation"@en .
+
+dcmi:Clause-replaces a cov:Clause ;
+    cov:clauseNumber "replaces" ;
+    cov:clauseTitle "replaces"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "replaces"@en .
+
+dcmi:Clause-requires a cov:Clause ;
+    cov:clauseNumber "requires" ;
+    cov:clauseTitle "requires"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "requires"@en .
+
+dcmi:Clause-rights a cov:Clause ;
+    cov:clauseNumber "rights" ;
+    cov:clauseTitle "rights"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "rights"@en .
+
+dcmi:Clause-rightsHolder a cov:Clause ;
+    cov:clauseNumber "rightsHolder" ;
+    cov:clauseTitle "rightsHolder"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "rightsHolder"@en .
+
+dcmi:Clause-source a cov:Clause ;
+    cov:clauseNumber "source" ;
+    cov:clauseTitle "source"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "source"@en .
+
+dcmi:Clause-spatial a cov:Clause ;
+    cov:clauseNumber "spatial" ;
+    cov:clauseTitle "spatial"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "spatial"@en .
+
+dcmi:Clause-subject a cov:Clause ;
+    cov:clauseNumber "subject" ;
+    cov:clauseTitle "subject"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "subject"@en .
+
+dcmi:Clause-tableOfContents a cov:Clause ;
+    cov:clauseNumber "tableOfContents" ;
+    cov:clauseTitle "tableOfContents"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "tableOfContents"@en .
+
+dcmi:Clause-temporal a cov:Clause ;
+    cov:clauseNumber "temporal" ;
+    cov:clauseTitle "temporal"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "temporal"@en .
+
+dcmi:Clause-title a cov:Clause ;
+    cov:clauseNumber "title" ;
+    cov:clauseTitle "title"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "title"@en .
+
+dcmi:Clause-type a cov:Clause ;
+    cov:clauseNumber "type" ;
+    cov:clauseTitle "type"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "type"@en .
+
+dcmi:Clause-valid a cov:Clause ;
+    cov:clauseNumber "valid" ;
+    cov:clauseTitle "valid"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-2 ;
+    rdfs:label "valid"@en .
+
+dcmi:Clause-section-3 a cov:Clause ;
+    cov:clauseNumber "section-3" ;
+    cov:clauseTitle "Section 3: Properties in the /elements/1.1/ namespace"@en ;
+    cov:isLeaf false ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-main-content ;
+    rdfs:label "Section 3: Properties in the /elements/1.1/ namespace"@en .
+
+dcmi:Clause-elements11-contributor a cov:Clause ;
+    cov:clauseNumber "elements11-contributor" ;
+    cov:clauseTitle "contributor"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-3 ;
+    rdfs:label "contributor"@en .
+
+dcmi:Clause-elements11-coverage a cov:Clause ;
+    cov:clauseNumber "elements11-coverage" ;
+    cov:clauseTitle "coverage"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-3 ;
+    rdfs:label "coverage"@en .
+
+dcmi:Clause-elements11-creator a cov:Clause ;
+    cov:clauseNumber "elements11-creator" ;
+    cov:clauseTitle "creator"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-3 ;
+    rdfs:label "creator"@en .
+
+dcmi:Clause-elements11-date a cov:Clause ;
+    cov:clauseNumber "elements11-date" ;
+    cov:clauseTitle "date"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-3 ;
+    rdfs:label "date"@en .
+
+dcmi:Clause-elements11-description a cov:Clause ;
+    cov:clauseNumber "elements11-description" ;
+    cov:clauseTitle "description"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-3 ;
+    rdfs:label "description"@en .
+
+dcmi:Clause-elements11-format a cov:Clause ;
+    cov:clauseNumber "elements11-format" ;
+    cov:clauseTitle "format"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-3 ;
+    rdfs:label "format"@en .
+
+dcmi:Clause-elements11-identifier a cov:Clause ;
+    cov:clauseNumber "elements11-identifier" ;
+    cov:clauseTitle "identifier"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-3 ;
+    rdfs:label "identifier"@en .
+
+dcmi:Clause-elements11-language a cov:Clause ;
+    cov:clauseNumber "elements11-language" ;
+    cov:clauseTitle "language"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-3 ;
+    rdfs:label "language"@en .
+
+dcmi:Clause-elements11-publisher a cov:Clause ;
+    cov:clauseNumber "elements11-publisher" ;
+    cov:clauseTitle "publisher"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-3 ;
+    rdfs:label "publisher"@en .
+
+dcmi:Clause-elements11-relation a cov:Clause ;
+    cov:clauseNumber "elements11-relation" ;
+    cov:clauseTitle "relation"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-3 ;
+    rdfs:label "relation"@en .
+
+dcmi:Clause-elements11-rights a cov:Clause ;
+    cov:clauseNumber "elements11-rights" ;
+    cov:clauseTitle "rights"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-3 ;
+    rdfs:label "rights"@en .
+
+dcmi:Clause-elements11-source a cov:Clause ;
+    cov:clauseNumber "elements11-source" ;
+    cov:clauseTitle "source"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-3 ;
+    rdfs:label "source"@en .
+
+dcmi:Clause-elements11-subject a cov:Clause ;
+    cov:clauseNumber "elements11-subject" ;
+    cov:clauseTitle "subject"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-3 ;
+    rdfs:label "subject"@en .
+
+dcmi:Clause-elements11-title a cov:Clause ;
+    cov:clauseNumber "elements11-title" ;
+    cov:clauseTitle "title"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-3 ;
+    rdfs:label "title"@en .
+
+dcmi:Clause-elements11-type a cov:Clause ;
+    cov:clauseNumber "elements11-type" ;
+    cov:clauseTitle "type"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-3 ;
+    rdfs:label "type"@en .
+
+dcmi:Clause-section-4 a cov:Clause ;
+    cov:clauseNumber "section-4" ;
+    cov:clauseTitle "Section 4: Vocabulary Encoding Schemes"@en ;
+    cov:isLeaf false ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-main-content ;
+    rdfs:label "Section 4: Vocabulary Encoding Schemes"@en .
+
+dcmi:Clause-DCMIType a cov:Clause ;
+    cov:clauseNumber "DCMIType" ;
+    cov:clauseTitle "DCMIType"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-4 ;
+    rdfs:label "DCMIType"@en .
+
+dcmi:Clause-DDC a cov:Clause ;
+    cov:clauseNumber "DDC" ;
+    cov:clauseTitle "DDC"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-4 ;
+    rdfs:label "DDC"@en .
+
+dcmi:Clause-IMT a cov:Clause ;
+    cov:clauseNumber "IMT" ;
+    cov:clauseTitle "IMT"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-4 ;
+    rdfs:label "IMT"@en .
+
+dcmi:Clause-LCC a cov:Clause ;
+    cov:clauseNumber "LCC" ;
+    cov:clauseTitle "LCC"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-4 ;
+    rdfs:label "LCC"@en .
+
+dcmi:Clause-LCSH a cov:Clause ;
+    cov:clauseNumber "LCSH" ;
+    cov:clauseTitle "LCSH"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-4 ;
+    rdfs:label "LCSH"@en .
+
+dcmi:Clause-MESH a cov:Clause ;
+    cov:clauseNumber "MESH" ;
+    cov:clauseTitle "MESH"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-4 ;
+    rdfs:label "MESH"@en .
+
+dcmi:Clause-NLM a cov:Clause ;
+    cov:clauseNumber "NLM" ;
+    cov:clauseTitle "NLM"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-4 ;
+    rdfs:label "NLM"@en .
+
+dcmi:Clause-TGN a cov:Clause ;
+    cov:clauseNumber "TGN" ;
+    cov:clauseTitle "TGN"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-4 ;
+    rdfs:label "TGN"@en .
+
+dcmi:Clause-UDC a cov:Clause ;
+    cov:clauseNumber "UDC" ;
+    cov:clauseTitle "UDC"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-4 ;
+    rdfs:label "UDC"@en .
+
+dcmi:Clause-section-5 a cov:Clause ;
+    cov:clauseNumber "section-5" ;
+    cov:clauseTitle "Section 5: Syntax Encoding Schemes"@en ;
+    cov:isLeaf false ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-main-content ;
+    rdfs:label "Section 5: Syntax Encoding Schemes"@en .
+
+dcmi:Clause-Box a cov:Clause ;
+    cov:clauseNumber "Box" ;
+    cov:clauseTitle "Box"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-5 ;
+    rdfs:label "Box"@en .
+
+dcmi:Clause-ISO3166 a cov:Clause ;
+    cov:clauseNumber "ISO3166" ;
+    cov:clauseTitle "ISO3166"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-5 ;
+    rdfs:label "ISO3166"@en .
+
+dcmi:Clause-ISO639-2 a cov:Clause ;
+    cov:clauseNumber "ISO639-2" ;
+    cov:clauseTitle "ISO639-2"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-5 ;
+    rdfs:label "ISO639-2"@en .
+
+dcmi:Clause-ISO639-3 a cov:Clause ;
+    cov:clauseNumber "ISO639-3" ;
+    cov:clauseTitle "ISO639-3"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-5 ;
+    rdfs:label "ISO639-3"@en .
+
+dcmi:Clause-Period a cov:Clause ;
+    cov:clauseNumber "Period" ;
+    cov:clauseTitle "Period"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-5 ;
+    rdfs:label "Period"@en .
+
+dcmi:Clause-Point a cov:Clause ;
+    cov:clauseNumber "Point" ;
+    cov:clauseTitle "Point"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-5 ;
+    rdfs:label "Point"@en .
+
+dcmi:Clause-RFC1766 a cov:Clause ;
+    cov:clauseNumber "RFC1766" ;
+    cov:clauseTitle "RFC1766"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-5 ;
+    rdfs:label "RFC1766"@en .
+
+dcmi:Clause-RFC3066 a cov:Clause ;
+    cov:clauseNumber "RFC3066" ;
+    cov:clauseTitle "RFC3066"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-5 ;
+    rdfs:label "RFC3066"@en .
+
+dcmi:Clause-RFC4646 a cov:Clause ;
+    cov:clauseNumber "RFC4646" ;
+    cov:clauseTitle "RFC4646"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-5 ;
+    rdfs:label "RFC4646"@en .
+
+dcmi:Clause-RFC5646 a cov:Clause ;
+    cov:clauseNumber "RFC5646" ;
+    cov:clauseTitle "RFC5646"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-5 ;
+    rdfs:label "RFC5646"@en .
+
+dcmi:Clause-URI a cov:Clause ;
+    cov:clauseNumber "URI" ;
+    cov:clauseTitle "URI"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-5 ;
+    rdfs:label "URI"@en .
+
+dcmi:Clause-W3CDTF a cov:Clause ;
+    cov:clauseNumber "W3CDTF" ;
+    cov:clauseTitle "W3CDTF"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-5 ;
+    rdfs:label "W3CDTF"@en .
+
+dcmi:Clause-section-6 a cov:Clause ;
+    cov:clauseNumber "section-6" ;
+    cov:clauseTitle "Section 6: Classes"@en ;
+    cov:isLeaf false ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-main-content ;
+    rdfs:label "Section 6: Classes"@en .
+
+dcmi:Clause-Agent a cov:Clause ;
+    cov:clauseNumber "Agent" ;
+    cov:clauseTitle "Agent"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "Agent"@en .
+
+dcmi:Clause-AgentClass a cov:Clause ;
+    cov:clauseNumber "AgentClass" ;
+    cov:clauseTitle "AgentClass"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "AgentClass"@en .
+
+dcmi:Clause-BibliographicResource a cov:Clause ;
+    cov:clauseNumber "BibliographicResource" ;
+    cov:clauseTitle "BibliographicResource"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "BibliographicResource"@en .
+
+dcmi:Clause-FileFormat a cov:Clause ;
+    cov:clauseNumber "FileFormat" ;
+    cov:clauseTitle "FileFormat"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "FileFormat"@en .
+
+dcmi:Clause-Frequency a cov:Clause ;
+    cov:clauseNumber "Frequency" ;
+    cov:clauseTitle "Frequency"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "Frequency"@en .
+
+dcmi:Clause-Jurisdiction a cov:Clause ;
+    cov:clauseNumber "Jurisdiction" ;
+    cov:clauseTitle "Jurisdiction"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "Jurisdiction"@en .
+
+dcmi:Clause-LicenseDocument a cov:Clause ;
+    cov:clauseNumber "LicenseDocument" ;
+    cov:clauseTitle "LicenseDocument"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "LicenseDocument"@en .
+
+dcmi:Clause-LinguisticSystem a cov:Clause ;
+    cov:clauseNumber "LinguisticSystem" ;
+    cov:clauseTitle "LinguisticSystem"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "LinguisticSystem"@en .
+
+dcmi:Clause-Location a cov:Clause ;
+    cov:clauseNumber "Location" ;
+    cov:clauseTitle "Location"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "Location"@en .
+
+dcmi:Clause-LocationPeriodOrJurisdiction a cov:Clause ;
+    cov:clauseNumber "LocationPeriodOrJurisdiction" ;
+    cov:clauseTitle "LocationPeriodOrJurisdiction"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "LocationPeriodOrJurisdiction"@en .
+
+dcmi:Clause-MediaType a cov:Clause ;
+    cov:clauseNumber "MediaType" ;
+    cov:clauseTitle "MediaType"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "MediaType"@en .
+
+dcmi:Clause-MediaTypeOrExtent a cov:Clause ;
+    cov:clauseNumber "MediaTypeOrExtent" ;
+    cov:clauseTitle "MediaTypeOrExtent"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "MediaTypeOrExtent"@en .
+
+dcmi:Clause-MethodOfAccrual a cov:Clause ;
+    cov:clauseNumber "MethodOfAccrual" ;
+    cov:clauseTitle "MethodOfAccrual"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "MethodOfAccrual"@en .
+
+dcmi:Clause-MethodOfInstruction a cov:Clause ;
+    cov:clauseNumber "MethodOfInstruction" ;
+    cov:clauseTitle "MethodOfInstruction"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "MethodOfInstruction"@en .
+
+dcmi:Clause-PeriodOfTime a cov:Clause ;
+    cov:clauseNumber "PeriodOfTime" ;
+    cov:clauseTitle "PeriodOfTime"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "PeriodOfTime"@en .
+
+dcmi:Clause-PhysicalMedium a cov:Clause ;
+    cov:clauseNumber "PhysicalMedium" ;
+    cov:clauseTitle "PhysicalMedium"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "PhysicalMedium"@en .
+
+dcmi:Clause-PhysicalResource a cov:Clause ;
+    cov:clauseNumber "PhysicalResource" ;
+    cov:clauseTitle "PhysicalResource"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "PhysicalResource"@en .
+
+dcmi:Clause-Policy a cov:Clause ;
+    cov:clauseNumber "Policy" ;
+    cov:clauseTitle "Policy"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "Policy"@en .
+
+dcmi:Clause-ProvenanceStatement a cov:Clause ;
+    cov:clauseNumber "ProvenanceStatement" ;
+    cov:clauseTitle "ProvenanceStatement"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "ProvenanceStatement"@en .
+
+dcmi:Clause-RightsStatement a cov:Clause ;
+    cov:clauseNumber "RightsStatement" ;
+    cov:clauseTitle "RightsStatement"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "RightsStatement"@en .
+
+dcmi:Clause-SizeOrDuration a cov:Clause ;
+    cov:clauseNumber "SizeOrDuration" ;
+    cov:clauseTitle "SizeOrDuration"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "SizeOrDuration"@en .
+
+dcmi:Clause-Standard a cov:Clause ;
+    cov:clauseNumber "Standard" ;
+    cov:clauseTitle "Standard"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-6 ;
+    rdfs:label "Standard"@en .
+
+dcmi:Clause-section-7 a cov:Clause ;
+    cov:clauseNumber "section-7" ;
+    cov:clauseTitle "Section 7: DCMI Type Vocabulary"@en ;
+    cov:isLeaf false ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-main-content ;
+    rdfs:label "Section 7: DCMI Type Vocabulary"@en .
+
+dcmi:Clause-Collection a cov:Clause ;
+    cov:clauseNumber "Collection" ;
+    cov:clauseTitle "Collection"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-7 ;
+    rdfs:label "Collection"@en .
+
+dcmi:Clause-Dataset a cov:Clause ;
+    cov:clauseNumber "Dataset" ;
+    cov:clauseTitle "Dataset"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-7 ;
+    rdfs:label "Dataset"@en .
+
+dcmi:Clause-Event a cov:Clause ;
+    cov:clauseNumber "Event" ;
+    cov:clauseTitle "Event"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-7 ;
+    rdfs:label "Event"@en .
+
+dcmi:Clause-Image a cov:Clause ;
+    cov:clauseNumber "Image" ;
+    cov:clauseTitle "Image"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-7 ;
+    rdfs:label "Image"@en .
+
+dcmi:Clause-InteractiveResource a cov:Clause ;
+    cov:clauseNumber "InteractiveResource" ;
+    cov:clauseTitle "InteractiveResource"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-7 ;
+    rdfs:label "InteractiveResource"@en .
+
+dcmi:Clause-MovingImage a cov:Clause ;
+    cov:clauseNumber "MovingImage" ;
+    cov:clauseTitle "MovingImage"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-7 ;
+    rdfs:label "MovingImage"@en .
+
+dcmi:Clause-PhysicalObject a cov:Clause ;
+    cov:clauseNumber "PhysicalObject" ;
+    cov:clauseTitle "PhysicalObject"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-7 ;
+    rdfs:label "PhysicalObject"@en .
+
+dcmi:Clause-Service a cov:Clause ;
+    cov:clauseNumber "Service" ;
+    cov:clauseTitle "Service"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-7 ;
+    rdfs:label "Service"@en .
+
+dcmi:Clause-Software a cov:Clause ;
+    cov:clauseNumber "Software" ;
+    cov:clauseTitle "Software"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-7 ;
+    rdfs:label "Software"@en .
+
+dcmi:Clause-Sound a cov:Clause ;
+    cov:clauseNumber "Sound" ;
+    cov:clauseTitle "Sound"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-7 ;
+    rdfs:label "Sound"@en .
+
+dcmi:Clause-StillImage a cov:Clause ;
+    cov:clauseNumber "StillImage" ;
+    cov:clauseTitle "StillImage"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-7 ;
+    rdfs:label "StillImage"@en .
+
+dcmi:Clause-Text a cov:Clause ;
+    cov:clauseNumber "Text" ;
+    cov:clauseTitle "Text"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-7 ;
+    rdfs:label "Text"@en .
+
+dcmi:Clause-section-8 a cov:Clause ;
+    cov:clauseNumber "section-8" ;
+    cov:clauseTitle "Section 8: Terms for vocabulary description"@en ;
+    cov:isLeaf false ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-main-content ;
+    rdfs:label "Section 8: Terms for vocabulary description"@en .
+
+dcmi:Clause-domainIncludes a cov:Clause ;
+    cov:clauseNumber "domainIncludes" ;
+    cov:clauseTitle "domainIncludes"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-8 ;
+    rdfs:label "domainIncludes"@en .
+
+dcmi:Clause-memberOf a cov:Clause ;
+    cov:clauseNumber "memberOf" ;
+    cov:clauseTitle "memberOf"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-8 ;
+    rdfs:label "memberOf"@en .
+
+dcmi:Clause-rangeIncludes a cov:Clause ;
+    cov:clauseNumber "rangeIncludes" ;
+    cov:clauseTitle "rangeIncludes"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-8 ;
+    rdfs:label "rangeIncludes"@en .
+
+dcmi:Clause-VocabularyEncodingScheme a cov:Clause ;
+    cov:clauseNumber "VocabularyEncodingScheme" ;
+    cov:clauseTitle "VocabularyEncodingScheme"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause dcmi:Clause-section-8 ;
+    rdfs:label "VocabularyEncodingScheme"@en .
+
+dcmi:Clause-section-9 a cov:Clause ;
+    cov:clauseNumber "section-9" ;
+    cov:clauseTitle "Section 9: Bibliography"@en ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:parentClause dcmi:Clause-main-content ;
+    rdfs:label "Section 9: Bibliography"@en .
+

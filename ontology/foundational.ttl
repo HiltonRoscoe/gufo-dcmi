@@ -1,0 +1,241 @@
+@prefix dcmi: <https://hiltonroscoe.com/ns/gufo/dcmi#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://hiltonroscoe.com/ns/gufo/dcmi#> a owl:Ontology ;
+    owl:imports <http://purl.org/nemo/gufo#> ,
+                <https://hiltonroscoe.com/ns/gufo/markup#> ,
+                <https://hiltonroscoe.com/ns/gufo/uri#> ,
+                <https://hiltonroscoe.com/ns/gufo/bcp47#grammar> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dc:title "gUFO-DCMI Metadata Terms spine"@en ;
+    rdfs:comment """
+        Edition: DCMI Metadata Terms, a DCMI Recommendation issued 2020-01-20.
+        Document identifier http://dublincore.org/specifications/dublin-core/dcmi-terms/2020-01-20/.
+        Pinned copy: references/dcmi-terms-2020-01-20.html, the specification body of that recommendation.
+        The fifteen-element set and the DCMI Type Vocabulary are sections of this edition.
+        Definitions here are original wording. dcmi:specQuote is unused.
+
+        Imports, before any domain axiom.
+        gUFO and markup are the two shared imports. They are not reference-table rows.
+        markup:Recommendation is a W3C Recommendation. This document's status line says
+        DCMI Recommendation, so the publication is a markup:NormativePublication and is
+        explicitly not a markup:Recommendation. It is not an markup:InternationalStandard.
+        ISO 15836-1:2017 and ISO 15836-2:2019 are other publications. T4. No ontology.
+        The DCMI Namespace Policy cited from section 1 is T4. No ontology.
+        RDF and RDFS are how the recommendation expresses terms. gufo-rdf11-owl2 has no
+        repository. T4. This ontology does not import an RDF ontology, does not declare
+        rdfs:Literal or rdfs:Class, and does not use rdfs:domain, rdfs:range, or
+        rdfs:subClassOf for those external IRIs. A literal range and the rdfs:Class
+        superclass of Agent Class are annotation strings.
+        The DCMI Abstract Model of 2007-06-04, cited from memberOf, is T4. No ontology.
+        RFC 3986 (http://www.ietf.org/rfc/rfc3986.txt) is the January 2005 URI syntax.
+        gufo-rfc3986 models RFC 3986, STD 66, January 2005. The strings name the same
+        document, edition, and date. T5, same construct. No owner axiom is false of
+        using uri:URI as the value class of the URI syntax encoding scheme: a URI stays
+        an abstract individual, disjoint from the grammar and from objects. This spine
+        imports https://hiltonroscoe.com/ns/gufo/uri#. It does not declare a second URI class.
+        RFC 5646 (http://www.ietf.org/rfc/rfc5646.txt) is the September 2009 language-tag
+        syntax. bcp47:LanguageTag, in https://hiltonroscoe.com/ns/gufo/bcp47#grammar,
+        is that set of tags. T5, same construct. No owner axiom is false of using that
+        class as the value class of the RFC 5646 syntax encoding scheme. This spine
+        imports the grammar ontology. It does not declare a second language-tag class.
+        RFC 4646, RFC 3066, and RFC 1766 are earlier language-tag documents. The grammar
+        models RFC 5646, not those editions. T2. Citation records are in
+        ontology/references.ttl, which is not in the reasoned closure. Those schemes
+        do not use bcp47:LanguageTag as a value class and are not subclasses of it.
+        ISO 8601, the W3C date-and-time note, and EDTF are T4. gufo-rfc3339-datetime
+        models RFC 3339, a different document, and is not imported.
+        The historical DCMI Terms URL, the Dublin Core Metadata Element Set 1.1, and
+        the DCMI Type Vocabulary of 2010-10-11 are earlier publications of parts this
+        edition states. No ontology of those editions. T4. The elements and the types
+        are encoded from this edition, in this namespace.
+        FOAF maker is named as an equivalent property of creator. No FOAF ontology. T4.
+        The annotation records the IRI. The properties are not owl:equivalentProperty.
+        Class terms are vocabulary entries, abstract individuals. They are not a
+        powertype over one base type: the type vocabulary includes an occurrence and
+        the class LocationPeriodOrJurisdiction groups a place, a period, and a
+        jurisdiction, which are not one gUFO particular. narrowsClass records the
+        recommendation's subclass link. It is not rdfs:subClassOf.
+        Publication, formal language, constraint, violation, amends, and alignsWith
+        stay in https://hiltonroscoe.com/ns/gufo/markup#.
+    """@en .
+
+dcmi:specQuote a owl:AnnotationProperty ;
+    rdfs:label "specification quotation"@en ;
+    rdfs:comment "Local fidelity annotation. Committed files contain zero triples of this property."@en .
+
+cov:clauseNumber a owl:AnnotationProperty .
+skos:definition a owl:AnnotationProperty .
+dcterms:license a owl:AnnotationProperty .
+dc:identifier a owl:AnnotationProperty .
+dc:date a owl:AnnotationProperty .
+
+dcmi:termUri a owl:AnnotationProperty ;
+    rdfs:label "term URI"@en ;
+    skos:definition "The global identifier the recommendation assigns to a term."@en ;
+    rdfs:range xsd:anyURI .
+
+dcmi:seeAlsoUri a owl:AnnotationProperty ;
+    rdfs:label "see also"@en ;
+    skos:definition "A URI the recommendation points to for a term, recorded as a reference token."@en ;
+    rdfs:range xsd:anyURI .
+
+dcmi:notedEquivalentUri a owl:AnnotationProperty ;
+    rdfs:label "noted equivalent URI"@en ;
+    skos:definition "An external property URI the recommendation names as equivalent. The annotation is not owl:equivalentProperty."@en ;
+    rdfs:range xsd:anyURI .
+
+dcmi:rdfSuperclassUri a owl:AnnotationProperty ;
+    rdfs:label "RDF superclass URI"@en ;
+    skos:definition "An external class URI the recommendation names as a superclass. The annotation is not rdfs:subClassOf."@en ;
+    rdfs:range xsd:anyURI .
+
+dcmi:literalRangeUri a owl:AnnotationProperty ;
+    rdfs:label "literal range URI"@en ;
+    skos:definition "The external literal class the recommendation names as a value range. The annotation is not rdfs:range."@en ;
+    rdfs:range xsd:anyURI .
+
+dcmi:notedRangeUri a owl:AnnotationProperty ;
+    rdfs:label "noted range URI"@en ;
+    skos:definition "A value URI the recommendation names that is not a term in this edition. The annotation is not rdfs:range."@en ;
+    rdfs:range xsd:anyURI .
+
+dc:title a owl:AnnotationProperty .
+
+# Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.
+# Narrowing of markup:FormalLanguage. No owner axiom is false of this class.
+dcmi:MetadataVocabulary a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:FormalLanguage ;
+    rdfs:label "metadata vocabulary"@en ;
+    skos:definition "The rule-set of DCMI metadata terms: properties, classes, syntax encoding schemes, and vocabulary encoding schemes, identified in four namespaces."@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. No owner axiom is false of this class. The vocabulary is a formal language. The publication that states it is an object."@en ;
+    cov:clauseNumber "section-1" .
+
+# Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.
+dcmi:Term a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "metadata term"@en ;
+    skos:definition "One named entry in the DCMI metadata vocabulary. The entry is not the resource a description is about."@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Section 1 lists the attributes every term carries."@en ;
+    cov:clauseNumber "section-1" .
+
+dcmi:PropertyTerm a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf dcmi:Term ;
+    rdfs:label "property term"@en ;
+    skos:definition "A DCMI term that relates a described resource to a value."@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType."@en ;
+    cov:clauseNumber "section-1" .
+
+dcmi:ClassTerm a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf dcmi:Term ;
+    rdfs:label "class term"@en ;
+    skos:definition "A DCMI term that names a kind of described resource. The term is the vocabulary entry, not that resource."@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not a powertype. A single gufo:categorizes base would treat an occurrence and a document as one particular, and the recommendation's subclass links cross place, period, and jurisdiction."@en ;
+    cov:clauseNumber "section-1" .
+
+dcmi:SyntaxEncodingScheme a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf dcmi:Term ;
+    rdfs:label "syntax encoding scheme"@en ;
+    skos:definition "A DCMI term that names a set of literal values identified by a syntax specification. The recommendation's badge for this kind is Datatype."@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType."@en ;
+    cov:clauseNumber "section-5" .
+
+dcmi:VocabularyScheme a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf dcmi:Term ;
+    rdfs:label "vocabulary encoding scheme"@en ;
+    skos:definition "A DCMI term that names an enumerated set of resources."@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType."@en ;
+    cov:clauseNumber "section-4" .
+
+dcmi:ElementProperty a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf dcmi:PropertyTerm ;
+    rdfs:label "element property"@en ;
+    skos:definition "A property term in the fifteen-element namespace. The recommendation states no formal literal range for these properties."@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The mirrored property in the terms namespace is a different term."@en ;
+    cov:clauseNumber "section-3" .
+
+dcmi:LiteralRangedProperty a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf dcmi:PropertyTerm ;
+    rdfs:label "literal-ranged property"@en ;
+    skos:definition "A property term whose specified value is a literal."@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The literal class is an external IRI, not a declared class."@en ;
+    cov:clauseNumber "section-2" .
+
+dcmi:PropertyTerm owl:disjointWith dcmi:ClassTerm , dcmi:SyntaxEncodingScheme , dcmi:VocabularyScheme .
+dcmi:ClassTerm owl:disjointWith dcmi:SyntaxEncodingScheme , dcmi:VocabularyScheme .
+dcmi:SyntaxEncodingScheme owl:disjointWith dcmi:VocabularyScheme .
+dcmi:ElementProperty owl:disjointWith dcmi:LiteralRangedProperty .
+
+dcmi:TermNamespace a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "term namespace"@en ;
+    skos:definition "A base URI that identifies one set of DCMI terms."@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Section 1 names four namespaces."@en ;
+    cov:clauseNumber "section-1" .
+
+dcmi:inNamespace a owl:ObjectProperty ;
+    rdfs:label "in namespace"@en ;
+    skos:definition "Relates a term to the namespace whose base URI is the prefix of the term's identifier."@en ;
+    rdfs:domain dcmi:Term ;
+    rdfs:range dcmi:TermNamespace .
+
+dcmi:narrowsProperty a owl:ObjectProperty ;
+    rdfs:label "narrows property"@en ;
+    skos:definition "Relates a property term to a property term the recommendation calls a broader property. The link is not rdfs:subPropertyOf."@en ;
+    rdfs:domain dcmi:PropertyTerm ;
+    rdfs:range dcmi:PropertyTerm .
+
+dcmi:narrowsClass a owl:ObjectProperty ;
+    rdfs:label "narrows class"@en ;
+    skos:definition "Relates a class term to a class term the recommendation calls a broader class. The link is not rdfs:subClassOf, because those terms are not one gUFO particular."@en ;
+    rdfs:domain dcmi:ClassTerm ;
+    rdfs:range dcmi:ClassTerm .
+
+dcmi:suggestsRange a owl:ObjectProperty ;
+    rdfs:label "suggests range"@en ;
+    skos:definition "Relates a property term to a term the recommendation suggests for values. The object may be a class term or a syntax encoding scheme. The link is not rdfs:range."@en ;
+    rdfs:domain dcmi:PropertyTerm ;
+    rdfs:range dcmi:Term .
+
+dcmi:suggestsDomain a owl:ObjectProperty ;
+    rdfs:label "suggests domain"@en ;
+    skos:definition "Relates a property term to a class term the recommendation suggests for subjects. The link is not rdfs:domain."@en ;
+    rdfs:domain dcmi:PropertyTerm ;
+    rdfs:range dcmi:ClassTerm .
+
+dcmi:hasDomain a owl:ObjectProperty ;
+    rdfs:label "has domain"@en ;
+    skos:definition "Relates a property term to the class term the recommendation names as its domain. The link is not rdfs:domain."@en ;
+    rdfs:domain dcmi:PropertyTerm ;
+    rdfs:range dcmi:ClassTerm .
+
+dcmi:hasRangeTerm a owl:ObjectProperty ;
+    rdfs:label "has range term"@en ;
+    skos:definition "Relates a property term to a class term the recommendation names as its range. The link is not rdfs:range."@en ;
+    rdfs:domain dcmi:PropertyTerm ;
+    rdfs:range dcmi:ClassTerm .
+
+dcmi:memberOfScheme a owl:ObjectProperty ;
+    rdfs:label "member of scheme"@en ;
+    skos:definition "Relates a term to the vocabulary encoding scheme the recommendation says contains it."@en ;
+    rdfs:domain dcmi:Term ;
+    rdfs:range dcmi:VocabularyScheme .
+
+dcmi:instanceOfTerm a owl:ObjectProperty ;
+    rdfs:label "instance of term"@en ;
+    skos:definition "Relates a class term to a class term the recommendation says classifies it. The link is not rdf:type."@en ;
+    rdfs:domain dcmi:ClassTerm ;
+    rdfs:range dcmi:ClassTerm .
+
+dcmi:valueClass a owl:ObjectProperty ;
+    rdfs:label "value class"@en ;
+    skos:definition "Relates a syntax encoding scheme to the class of values that scheme names. The object is a class already declared by an imported ontology."@en ;
+    rdfs:domain dcmi:SyntaxEncodingScheme .

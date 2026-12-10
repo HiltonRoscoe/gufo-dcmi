@@ -1,0 +1,7 @@
+{
+  "title": "DCMI Metadata Terms",
+  "modules": {
+    "foundational": "foundational.ttl",
+    "terms": "terms.ttl"
+  }
+}
